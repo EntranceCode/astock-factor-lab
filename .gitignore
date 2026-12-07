@@ -1,0 +1,28 @@
+# 忽略：虚拟环境
+.venv/
+venv/
+env/
+
+# 忽略：行情数据与中间产物（体积大，可由 collect/ 重新采集）
+data/
+
+# 忽略：日志
+*.log
+
+# 忽略：Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 忽略：编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 忽略：临时文件
+*.tmp
+~$*

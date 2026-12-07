@@ -1,0 +1,60 @@
+{
+ "prereg": "config/prereg_size10.json",
+ "window": [
+  "2024-01-01",
+  "2026-12-31"
+ ],
+ "rule": {
+  "n_hold": 10,
+  "cost_bp": 55.0,
+  "illiq_tail": 0.2,
+  "max_per_ind": 2,
+  "price_cap": 20.0,
+  "rebalance": "annual",
+  "draws": 30
+ },
+ "result": {
+  "days": 706,
+  "ann_net": 0.053967,
+  "sharpe": 0.325,
+  "max_dd": -0.3485,
+  "by_year": {
+   "2024": {
+    "ann_net": 0.007109,
+    "sharpe": 0.223,
+    "days": 242
+   },
+   "2025": {
+    "ann_net": 0.362876,
+    "sharpe": 1.695,
+    "days": 243
+   },
+   "2026": {
+    "ann_net": -0.16495,
+    "sharpe": -0.7,
+    "days": 221
+   }
+  },
+  "pos_years": 2,
+  "total_years": 3,
+  "draw_dispersion": {
+   "sharpe_median": 0.325,
+   "sharpe_p10": 0.156,
+   "sharpe_p90": 0.423,
+   "ann_median": 0.0537,
+   "ann_p10": -0.0005,
+   "pct_draws_positive": 0.9
+  },
+  "holdings": [
+   10
+  ]
+ },
+ "verdict": "PASS",
+ "trap_reference": {
+  "desc": "Q5 里信号最强(=成交额最小)的 10 只",
+  "ann_gross": -0.0904,
+  "ann_net": -0.2112,
+  "max_dd": -0.9941,
+  "note": "已核并非脏数据，是极端流动性陷阱"
+ }
+}

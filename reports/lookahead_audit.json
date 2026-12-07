@@ -1,0 +1,442 @@
+{
+ "generated_at": "2026-12-07T16:47:30",
+ "method": "截断对比: factor(date<=T) vs factor(全量) 在同一 T 上逐值相等，容差 0",
+ "cutoffs": [
+  "2015-03-09",
+  "2017-03-30",
+  "2019-04-25",
+  "2021-05-27",
+  "2023-06-27",
+  "2025-07-28"
+ ],
+ "factors": [
+  {
+   "factor": "rev5",
+   "verdict": "PASS",
+   "n_cutoffs": 6,
+   "mismatches": 0,
+   "nan_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 193,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 205,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 202,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 197,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    }
+   ]
+  },
+  {
+   "factor": "mom20",
+   "verdict": "PASS",
+   "n_cutoffs": 6,
+   "mismatches": 0,
+   "nan_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 190,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 205,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 202,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 197,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    }
+   ]
+  },
+  {
+   "factor": "vol20",
+   "verdict": "PASS",
+   "n_cutoffs": 6,
+   "mismatches": 0,
+   "nan_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 190,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 205,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 202,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 197,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    }
+   ]
+  },
+  {
+   "factor": "turn20",
+   "verdict": "PASS",
+   "n_cutoffs": 6,
+   "mismatches": 0,
+   "nan_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 154,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 190,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 202,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 201,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 197,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 194,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    }
+   ]
+  },
+  {
+   "factor": "size",
+   "verdict": "PASS",
+   "n_cutoffs": 6,
+   "mismatches": 0,
+   "nan_mismatches": 0,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 190,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 206,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 207,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 205,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 197,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 194,
+     "one_side_nan": 0,
+     "max_abs_diff": 0.0,
+     "mismatch": 0
+    }
+   ]
+  },
+  {
+   "factor": "mom20_bad",
+   "verdict": "FAIL",
+   "n_cutoffs": 6,
+   "mismatches": 1208,
+   "nan_mismatches": 1208,
+   "max_abs_diff": 0.0,
+   "detail": [
+    {
+     "cutoff": "2015-03-09",
+     "codes_full": 193,
+     "codes_trunc": 193,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 190,
+     "max_abs_diff": 0.0,
+     "mismatch": 190
+    },
+    {
+     "cutoff": "2017-03-30",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 207,
+     "max_abs_diff": 0.0,
+     "mismatch": 207
+    },
+    {
+     "cutoff": "2019-04-25",
+     "codes_full": 207,
+     "codes_trunc": 207,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 207,
+     "max_abs_diff": 0.0,
+     "mismatch": 207
+    },
+    {
+     "cutoff": "2021-05-27",
+     "codes_full": 205,
+     "codes_trunc": 205,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 205,
+     "max_abs_diff": 0.0,
+     "mismatch": 205
+    },
+    {
+     "cutoff": "2023-06-27",
+     "codes_full": 202,
+     "codes_trunc": 202,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 202,
+     "max_abs_diff": 0.0,
+     "mismatch": 202
+    },
+    {
+     "cutoff": "2025-07-28",
+     "codes_full": 197,
+     "codes_trunc": 197,
+     "same_code_set": true,
+     "compared": 0,
+     "one_side_nan": 197,
+     "max_abs_diff": 0.0,
+     "mismatch": 197
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "rev5": "PASS",
+  "mom20": "PASS",
+  "vol20": "PASS",
+  "turn20": "PASS",
+  "size": "PASS",
+  "mom20_bad": "FAIL"
+ }
+}

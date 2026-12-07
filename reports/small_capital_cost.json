@@ -1,0 +1,23 @@
+{
+ "10": {
+  "pos_yuan": 2000,
+  "effective_cost_bp": 55.0,
+  "ann_net": 0.125657,
+  "sharpe": 0.539,
+  "turnover": 7.4
+ },
+ "20": {
+  "pos_yuan": 1000,
+  "effective_cost_bp": 105.0,
+  "ann_net": 0.084399,
+  "sharpe": 0.418,
+  "turnover": 7.4
+ },
+ "30": {
+  "pos_yuan": 667,
+  "effective_cost_bp": 154.9,
+  "ann_net": 0.044702,
+  "sharpe": 0.299,
+  "turnover": 7.4
+ }
+}

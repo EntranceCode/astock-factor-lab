@@ -1,0 +1,263 @@
+{
+ "prereg": "config/prereg_attrib2026_step2.json",
+ "by_year": {
+  "2005": {
+   "days": 142,
+   "market": -0.148156,
+   "q1": -0.161086,
+   "q5_gross": 0.00144,
+   "ls": 0.189846,
+   "excess": 0.176632,
+   "q5_amt_pct": 0.1269,
+   "mono_strength": 0.6,
+   "q5_n": 22
+  },
+  "2007": {
+   "days": 163,
+   "market": 0.499066,
+   "q1": 0.365527,
+   "q5_gross": 0.972912,
+   "ls": 0.433797,
+   "excess": 0.320951,
+   "q5_amt_pct": 0.111,
+   "mono_strength": 0.6,
+   "q5_n": 21
+  },
+  "2008": {
+   "days": 204,
+   "market": -0.436715,
+   "q1": -0.532257,
+   "q5_gross": -0.171786,
+   "ls": 0.652786,
+   "excess": 0.457733,
+   "q5_amt_pct": 0.1193,
+   "mono_strength": 0.7,
+   "q5_n": 22
+  },
+  "2009": {
+   "days": 224,
+   "market": 1.446272,
+   "q1": 1.080539,
+   "q5_gross": 2.72582,
+   "ls": 0.763693,
+   "excess": 0.52685,
+   "q5_amt_pct": 0.125,
+   "mono_strength": 1.0,
+   "q5_n": 22
+  },
+  "2010": {
+   "days": 217,
+   "market": 0.117207,
+   "q1": -0.068026,
+   "q5_gross": 0.251582,
+   "ls": 0.30852,
+   "excess": 0.111697,
+   "q5_amt_pct": 0.1151,
+   "mono_strength": 0.8,
+   "q5_n": 22
+  },
+  "2011": {
+   "days": 217,
+   "market": -0.113417,
+   "q1": -0.272949,
+   "q5_gross": 0.049596,
+   "ls": 0.410931,
+   "excess": 0.176182,
+   "q5_amt_pct": 0.1142,
+   "mono_strength": 1.0,
+   "q5_n": 22
+  },
+  "2012": {
+   "days": 220,
+   "market": -0.025585,
+   "q1": -0.164255,
+   "q5_gross": 0.04714,
+   "ls": 0.231802,
+   "excess": 0.070491,
+   "q5_amt_pct": 0.1086,
+   "mono_strength": 0.9,
+   "q5_n": 22
+  },
+  "2013": {
+   "days": 219,
+   "market": 0.165988,
+   "q1": 0.099594,
+   "q5_gross": 0.212532,
+   "ls": 0.070482,
+   "excess": 0.032843,
+   "q5_amt_pct": 0.1129,
+   "mono_strength": 0.6,
+   "q5_n": 23
+  },
+  "2014": {
+   "days": 226,
+   "market": 0.517157,
+   "q1": 0.282133,
+   "q5_gross": 0.797069,
+   "ls": 0.3788,
+   "excess": 0.18104,
+   "q5_amt_pct": 0.1143,
+   "mono_strength": 0.9,
+   "q5_n": 23
+  },
+  "2015": {
+   "days": 127,
+   "market": 0.346651,
+   "q1": 0.080271,
+   "q5_gross": 0.586555,
+   "ls": 0.464767,
+   "excess": 0.183411,
+   "q5_amt_pct": 0.1174,
+   "mono_strength": 1.0,
+   "q5_n": 21
+  },
+  "2016": {
+   "days": 224,
+   "market": 0.050453,
+   "q1": -0.224162,
+   "q5_gross": 0.309821,
+   "ls": 0.665539,
+   "excess": 0.243288,
+   "q5_amt_pct": 0.122,
+   "mono_strength": 1.0,
+   "q5_n": 22
+  },
+  "2017": {
+   "days": 225,
+   "market": -0.125939,
+   "q1": -0.029376,
+   "q5_gross": -0.228052,
+   "ls": -0.215358,
+   "excess": -0.115359,
+   "q5_amt_pct": 0.1171,
+   "mono_strength": -0.6,
+   "q5_n": 23
+  },
+  "2018": {
+   "days": 225,
+   "market": -0.247126,
+   "q1": -0.277679,
+   "q5_gross": -0.182667,
+   "ls": 0.104135,
+   "excess": 0.082965,
+   "q5_amt_pct": 0.1103,
+   "mono_strength": 0.9,
+   "q5_n": 23
+  },
+  "2019": {
+   "days": 225,
+   "market": 0.203477,
+   "q1": 0.042263,
+   "q5_gross": 0.287601,
+   "ls": 0.216615,
+   "excess": 0.068346,
+   "q5_amt_pct": 0.1048,
+   "mono_strength": 0.4,
+   "q5_n": 23
+  },
+  "2020": {
+   "days": 224,
+   "market": 0.129725,
+   "q1": 0.261046,
+   "q5_gross": 0.09633,
+   "ls": -0.160822,
+   "excess": -0.036423,
+   "q5_amt_pct": 0.1082,
+   "mono_strength": -0.5,
+   "q5_n": 23
+  },
+  "2021": {
+   "days": 223,
+   "market": 0.134479,
+   "q1": -0.069266,
+   "q5_gross": 0.204615,
+   "ls": 0.241945,
+   "excess": 0.056356,
+   "q5_amt_pct": 0.1008,
+   "mono_strength": 0.8,
+   "q5_n": 23
+  },
+  "2022": {
+   "days": 222,
+   "market": 0.043869,
+   "q1": -0.137751,
+   "q5_gross": 0.292764,
+   "ls": 0.468579,
+   "excess": 0.235118,
+   "q5_amt_pct": 0.1054,
+   "mono_strength": 1.0,
+   "q5_n": 23
+  },
+  "2023": {
+   "days": 223,
+   "market": 0.000203,
+   "q1": -0.153922,
+   "q5_gross": 0.154951,
+   "ls": 0.348054,
+   "excess": 0.152583,
+   "q5_amt_pct": 0.1032,
+   "mono_strength": 0.7,
+   "q5_n": 23
+  },
+  "2024": {
+   "days": 222,
+   "market": 0.195194,
+   "q1": 0.029854,
+   "q5_gross": 0.245274,
+   "ls": 0.205684,
+   "excess": 0.052129,
+   "q5_amt_pct": 0.1066,
+   "mono_strength": 0.9,
+   "q5_n": 22
+  },
+  "2025": {
+   "days": 224,
+   "market": 0.218043,
+   "q1": 0.107552,
+   "q5_gross": 0.483912,
+   "ls": 0.302834,
+   "excess": 0.216965,
+   "q5_amt_pct": 0.1065,
+   "mono_strength": 0.9,
+   "q5_n": 22
+  },
+  "2026": {
+   "days": 221,
+   "market": -0.110079,
+   "q1": -0.230379,
+   "q5_gross": -0.101244,
+   "ls": 0.09661,
+   "excess": 0.009462,
+   "q5_amt_pct": 0.1055,
+   "mono_strength": 0.6,
+   "q5_n": 21
+  }
+ },
+ "hypothesis_1": {
+  "q5_net_2026": -0.113137,
+  "q5_gross_2026": -0.101244,
+  "q1_gross_2026": -0.230379,
+  "market_gross_2026": -0.110079,
+  "ls_q5_minus_q1_2026": 0.09661,
+  "excess_q5_vs_market_2026": 0.009462,
+  "beta_share": 0.973,
+  "cond_market_negative": true,
+  "cond_share_ge_70pct": true,
+  "cond_ls_positive": true,
+  "supported": true
+ },
+ "hypothesis_2": {
+  "q5_amt_pct_2025": 0.1065,
+  "q5_amt_pct_2026": 0.1055,
+  "pct_change": -0.0094,
+  "mono_strength_2026": 0.6,
+  "mono_ref_2021_2025": 0.86,
+  "mono_ratio": 0.6977,
+  "cond_amt_pct_up_20": false,
+  "cond_mono_below_half": false,
+  "supported": false
+ },
+ "verdict": "H1_ONLY",
+ "label": "①成立：市场不好，不是因子坏了",
+ "t_caveat": "t 由逐日 IC 的 mean/std × sqrt(有效日) 得出，5 日前瞻、相邻日重叠，高估；只可同窗口横向比"
+}

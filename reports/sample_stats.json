@@ -1,0 +1,37 @@
+{
+ "raw_rows": 2884720,
+ "raw_codes": 1028,
+ "stock_rows": 2811597,
+ "stock_codes": 1000,
+ "index_rows_dropped": 73123,
+ "feature_rows": 2522121,
+ "feature_codes": 1000,
+ "drop_share": 0.103,
+ "attrib_rows": {
+  "停牌或非交易": 99015,
+  "ST": 111737,
+  "上市不足60日": 59000,
+  "次日涨停买不进": 47872
+ },
+ "xs": {
+  "min": 67,
+  "p05": 809,
+  "median": 900,
+  "mean": 888.7,
+  "max": 966,
+  "days": 2838
+ },
+ "codes_below_minxs": 0,
+ "per_code_rows": {
+  "min": 31,
+  "median": 2707,
+  "max": 2837
+ },
+ "failed_codes": {
+  "sz.399332": "hfq 缺失 2044/2509",
+  "sz.399936": "hfq 缺失 2162/2509",
+  "sz.399944": "hfq 缺失 1027/2509",
+  "sz.399949": "hfq 缺失 2162/2509"
+ },
+ "failed_is_index": 4
+}

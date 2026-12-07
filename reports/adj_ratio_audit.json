@@ -1,0 +1,9274 @@
+{
+ "generated_at": "2026-12-07T16:23:49",
+ "raw_rows": 2884720,
+ "codes": 1028,
+ "date_min": "2015-01-05",
+ "date_max": "2026-12-04",
+ "gate1_adj_ratio": {
+  "codes_checked": 1028,
+  "codes_with_neg_jump": 4,
+  "neg_jump_rows": 4,
+  "nan_ratio_rows": 2,
+  "pass": true,
+  "codes": [
+   {
+    "code": "sh.600004",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600005",
+    "rows": 514,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2017-02-14"
+   },
+   {
+    "code": "sh.600012",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600018",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600023",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600027",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600030",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600035",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600037",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600038",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600039",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600054",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600062",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600063",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600066",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600067",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600070",
+    "rows": 2509,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2025-04-30"
+   },
+   {
+    "code": "sh.600071",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600073",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600074",
+    "rows": 1318,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2020-06-02"
+   },
+   {
+    "code": "sh.600081",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600083",
+    "rows": 2470,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2025-03-05"
+   },
+   {
+    "code": "sh.600084",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600094",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600095",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600100",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600104",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600108",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600110",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600111",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600113",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600120",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600121",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600125",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600127",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600128",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600131",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600135",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600139",
+    "rows": 2002,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2023-03-27"
+   },
+   {
+    "code": "sh.600143",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600149",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600150",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600151",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600152",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600153",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600159",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600160",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600170",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600175",
+    "rows": 1369,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2020-08-14"
+   },
+   {
+    "code": "sh.600182",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600190",
+    "rows": 2566,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2025-07-24"
+   },
+   {
+    "code": "sh.600200",
+    "rows": 2673,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2025-12-30"
+   },
+   {
+    "code": "sh.600201",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600203",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600208",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600212",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600217",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600219",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 18,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600223",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600229",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600231",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600237",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600241",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600243",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600246",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600248",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600250",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600257",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600259",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600260",
+    "rows": 1974,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2023-02-15"
+   },
+   {
+    "code": "sh.600266",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600267",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600269",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600272",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600275",
+    "rows": 1816,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-22"
+   },
+   {
+    "code": "sh.600281",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600283",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600285",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600289",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600291",
+    "rows": 1810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-14"
+   },
+   {
+    "code": "sh.600293",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600297",
+    "rows": 2349,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-28"
+   },
+   {
+    "code": "sh.600299",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600300",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600303",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600308",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600309",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600310",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600315",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600316",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600320",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600322",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600329",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600330",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600333",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600335",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600336",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600337",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600340",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600346",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600352",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600358",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600361",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600367",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600372",
+    "rows": 2897,
+    "neg_jumps": 1,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600377",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600381",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600385",
+    "rows": 1827,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-07-07"
+   },
+   {
+    "code": "sh.600386",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600395",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600396",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600398",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600406",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600410",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600419",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600421",
+    "rows": 2787,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-06-25"
+   },
+   {
+    "code": "sh.600425",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600426",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600428",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600429",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600432",
+    "rows": 861,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2018-07-13"
+   },
+   {
+    "code": "sh.600433",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600439",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600448",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600449",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600458",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600461",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600467",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600468",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600469",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600475",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600481",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600483",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600485",
+    "rows": 1560,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2021-06-01"
+   },
+   {
+    "code": "sh.600487",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600489",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600490",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600496",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600500",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600501",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600502",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600505",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600509",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600515",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600516",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600518",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600520",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600522",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600526",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600531",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600533",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600537",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600538",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600539",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600546",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600549",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600551",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600556",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600557",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600558",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600559",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600560",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600561",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600562",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600568",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600570",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600573",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600575",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600584",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600586",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600587",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600588",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600592",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600596",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600597",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600598",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600600",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600602",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600605",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600612",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600613",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600616",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600618",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600619",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600623",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600624",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600626",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600628",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600630",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600635",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600636",
+    "rows": 2788,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-06-26"
+   },
+   {
+    "code": "sh.600637",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600639",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600641",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600642",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600644",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600647",
+    "rows": 2309,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2024-07-03"
+   },
+   {
+    "code": "sh.600649",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600653",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600654",
+    "rows": 2897,
+    "neg_jumps": 1,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600656",
+    "rows": 332,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2016-05-13"
+   },
+   {
+    "code": "sh.600661",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600668",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600674",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600676",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600681",
+    "rows": 2897,
+    "neg_jumps": 1,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600683",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600687",
+    "rows": 1500,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2021-03-03"
+   },
+   {
+    "code": "sh.600688",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600691",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600692",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600695",
+    "rows": 1810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-14"
+   },
+   {
+    "code": "sh.600701",
+    "rows": 1541,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2021-04-30"
+   },
+   {
+    "code": "sh.600703",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600706",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600720",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600721",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600724",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600726",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600738",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600739",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600743",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600745",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600747",
+    "rows": 1206,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-12-12"
+   },
+   {
+    "code": "sh.600749",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600754",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600756",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600757",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600760",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600763",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600766",
+    "rows": 2309,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2024-07-03"
+   },
+   {
+    "code": "sh.600768",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600769",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600771",
+    "rows": 2897,
+    "neg_jumps": 1,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600774",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600775",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600777",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600778",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600783",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600785",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600790",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600793",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600796",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600798",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600801",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600803",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600804",
+    "rows": 2550,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2025-07-02"
+   },
+   {
+    "code": "sh.600808",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600811",
+    "rows": 2509,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2025-04-30"
+   },
+   {
+    "code": "sh.600812",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600814",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600818",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600819",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600822",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600824",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600826",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600830",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600833",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600841",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600843",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600855",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600862",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600863",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600866",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600867",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600868",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600881",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600884",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600887",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600888",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600889",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600892",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600893",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600897",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600898",
+    "rows": 2453,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2025-02-10"
+   },
+   {
+    "code": "sh.600961",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600967",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600970",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600971",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600975",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600978",
+    "rows": 1513,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2021-03-22"
+   },
+   {
+    "code": "sh.600980",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600981",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600983",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600986",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600995",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.600999",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 18,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601000",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601002",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601005",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601007",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601009",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601011",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601015",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601038",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601069",
+    "rows": 2884,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601098",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601099",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601100",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601118",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601139",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601166",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601168",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601188",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601216",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601218",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601222",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601233",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601258",
+    "rows": 2065,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2023-06-30"
+   },
+   {
+    "code": "sh.601336",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601368",
+    "rows": 2790,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-06-12",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601388",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601390",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601515",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601588",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601600",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601601",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601608",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601618",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601633",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601636",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601669",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601677",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601678",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601689",
+    "rows": 2849,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-03-19",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601699",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601717",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601718",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601766",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601789",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601798",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601808",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601857",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 24,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601872",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601888",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601899",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601928",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601933",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601939",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601965",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601988",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.601989",
+    "rows": 2596,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2025-09-04"
+   },
+   {
+    "code": "sh.601996",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603006",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603010",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603011",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603015",
+    "rows": 2861,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-03-03",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603019",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603066",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603077",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603099",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603118",
+    "rows": 2865,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-02-25",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603126",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603158",
+    "rows": 2848,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-03-20",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603166",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603169",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603188",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603198",
+    "rows": 2801,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-05-28",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603227",
+    "rows": 2810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-05-15",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603288",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603306",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603308",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603333",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603338",
+    "rows": 2845,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-03-25",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603368",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603369",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603398",
+    "rows": 2670,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-12-09",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603456",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603508",
+    "rows": 2659,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-12-24",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603558",
+    "rows": 2881,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-27",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603568",
+    "rows": 2801,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-05-28",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603599",
+    "rows": 2812,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-05-13",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603600",
+    "rows": 2883,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-01-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603606",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603609",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603618",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-02-17",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603686",
+    "rows": 2882,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-26",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603688",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603703",
+    "rows": 2825,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-04-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603718",
+    "rows": 2810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-05-15",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603788",
+    "rows": 2886,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-20",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603800",
+    "rows": 2669,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-12-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603838",
+    "rows": 2778,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-07-01",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603866",
+    "rows": 2661,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-12-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603869",
+    "rows": 2844,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-03-26",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603901",
+    "rows": 2800,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-05-29",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603936",
+    "rows": 2670,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-12-09",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603979",
+    "rows": 2779,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-06-30",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603988",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603989",
+    "rows": 2810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-05-15",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sh.603996",
+    "rows": 1560,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-12-22",
+    "last_date": "2022-05-24"
+   },
+   {
+    "code": "sh.603998",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 21,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000005",
+    "rows": 2265,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2024-04-26"
+   },
+   {
+    "code": "sz.000006",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000007",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000012",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000014",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000016",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-10-22"
+   },
+   {
+    "code": "sz.000017",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000018",
+    "rows": 1223,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2020-01-07"
+   },
+   {
+    "code": "sz.000019",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000021",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000022",
+    "rows": 973,
+    "neg_jumps": 0,
+    "nan_ratio": 1,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2018-12-26"
+   },
+   {
+    "code": "sz.000023",
+    "rows": 2352,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2024-09-02"
+   },
+   {
+    "code": "sz.000025",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000026",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000028",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000034",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000035",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000037",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000045",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000050",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000058",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000059",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000060",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000068",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000069",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000070",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000078",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000088",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000099",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000100",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000153",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000155",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000157",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000400",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000409",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000415",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000421",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000425",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000504",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000513",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000514",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000516",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000520",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000531",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000533",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000534",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000538",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000539",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000540",
+    "rows": 2065,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2023-06-30"
+   },
+   {
+    "code": "sz.000545",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000546",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000548",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000554",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000555",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000557",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000559",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000572",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000581",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000584",
+    "rows": 2556,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2025-07-10"
+   },
+   {
+    "code": "sz.000587",
+    "rows": 2007,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2023-04-03"
+   },
+   {
+    "code": "sz.000592",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000593",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000596",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000599",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000603",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000606",
+    "rows": 2069,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2023-07-06"
+   },
+   {
+    "code": "sz.000607",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000611",
+    "rows": 1820,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-28"
+   },
+   {
+    "code": "sz.000612",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000613",
+    "rows": 1821,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-29"
+   },
+   {
+    "code": "sz.000627",
+    "rows": 2613,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2025-09-29"
+   },
+   {
+    "code": "sz.000628",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000635",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000637",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000651",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000657",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000662",
+    "rows": 1527,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2021-04-12"
+   },
+   {
+    "code": "sz.000665",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000670",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000676",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000682",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000686",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000695",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000702",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000703",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000705",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000707",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000708",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000715",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000716",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000720",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000721",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000729",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000731",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000733",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000735",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000739",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000758",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000759",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000760",
+    "rows": 1597,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2021-07-23"
+   },
+   {
+    "code": "sz.000761",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000766",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000768",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000776",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000777",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000778",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000779",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000782",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000785",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000788",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000798",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000802",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000803",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000806",
+    "rows": 2069,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2023-07-06"
+   },
+   {
+    "code": "sz.000812",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000815",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000818",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000833",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000835",
+    "rows": 1795,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2022-05-23"
+   },
+   {
+    "code": "sz.000836",
+    "rows": 2337,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-12"
+   },
+   {
+    "code": "sz.000837",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000838",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000839",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000850",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000860",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000869",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000875",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000876",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000877",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000878",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000880",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000881",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000882",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000885",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000886",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000888",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000889",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000895",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 19,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000900",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000902",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000903",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000908",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000913",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000915",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000916",
+    "rows": 728,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2017-12-25"
+   },
+   {
+    "code": "sz.000919",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000926",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000927",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000929",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000930",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000931",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000935",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000937",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000938",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000948",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000953",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000959",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000961",
+    "rows": 2315,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2024-07-11"
+   },
+   {
+    "code": "sz.000966",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000969",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000970",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000971",
+    "rows": 2324,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2024-07-24"
+   },
+   {
+    "code": "sz.000973",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000979",
+    "rows": 975,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2018-12-28"
+   },
+   {
+    "code": "sz.000981",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000987",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000989",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000990",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000993",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.000995",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002009",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002012",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002013",
+    "rows": 1996,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2023-03-17"
+   },
+   {
+    "code": "sz.002014",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002015",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002019",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002022",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002024",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002025",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002026",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002027",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002030",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002034",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002035",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002036",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002044",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002049",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002051",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002052",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002062",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002070",
+    "rows": 1100,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-07-09"
+   },
+   {
+    "code": "sz.002072",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002073",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002076",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002077",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002079",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002080",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002083",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002089",
+    "rows": 2259,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2024-04-18"
+   },
+   {
+    "code": "sz.002091",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002093",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002094",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002095",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002097",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002098",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002101",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002102",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002104",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002111",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002113",
+    "rows": 2095,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2023-08-11"
+   },
+   {
+    "code": "sz.002115",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002116",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002119",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002124",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002127",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002130",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002132",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002140",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002144",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002149",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002155",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002156",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002162",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002171",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002173",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002174",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002175",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002177",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002179",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002181",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002183",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002185",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002186",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002187",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002188",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002190",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002191",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002192",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002200",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002201",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002211",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002213",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002215",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002219",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002222",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002225",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002227",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002228",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002231",
+    "rows": 2727,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-03-26"
+   },
+   {
+    "code": "sz.002232",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002234",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002239",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002240",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002241",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002243",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002248",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002249",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002251",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002253",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002258",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002262",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002265",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002266",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002268",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002271",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002275",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 18,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002277",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002283",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002286",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002289",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002292",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002295",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002296",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002297",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002299",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002301",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002303",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002304",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002309",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002311",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002315",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002317",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002318",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002320",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002323",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002324",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002325",
+    "rows": 2340,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-15"
+   },
+   {
+    "code": "sz.002327",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002334",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002339",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002341",
+    "rows": 2346,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-23"
+   },
+   {
+    "code": "sz.002342",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002347",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002349",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002350",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002353",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002354",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002357",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002366",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002367",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002377",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002380",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002383",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002384",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002390",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002392",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002394",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002396",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002406",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002410",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002417",
+    "rows": 2071,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2023-07-10"
+   },
+   {
+    "code": "sz.002418",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002428",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002440",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002442",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002443",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002445",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002446",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002447",
+    "rows": 1819,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-27"
+   },
+   {
+    "code": "sz.002448",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002449",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002450",
+    "rows": 1559,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2021-05-31"
+   },
+   {
+    "code": "sz.002454",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002455",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002458",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002460",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002461",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002470",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002474",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002476",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002481",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002482",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002487",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002490",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002494",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002495",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002497",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002499",
+    "rows": 2017,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2023-04-18"
+   },
+   {
+    "code": "sz.002500",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002502",
+    "rows": 2355,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2024-09-05"
+   },
+   {
+    "code": "sz.002504",
+    "rows": 2101,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2023-08-21"
+   },
+   {
+    "code": "sz.002506",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002507",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002510",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002512",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002517",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002520",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002530",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002535",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002540",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 18,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002545",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002547",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002548",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002550",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002552",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002553",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002565",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002567",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002571",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002573",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002579",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002580",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002582",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002583",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002587",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002595",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002597",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002602",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002603",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002606",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002607",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002611",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002617",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002619",
+    "rows": 1781,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2022-04-28"
+   },
+   {
+    "code": "sz.002620",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002622",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002623",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002626",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002627",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002628",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002632",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002633",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002642",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002645",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002646",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002647",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002648",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002655",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002657",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002660",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002663",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002665",
+    "rows": 2347,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-26"
+   },
+   {
+    "code": "sz.002667",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002668",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002669",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002670",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002675",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002679",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002684",
+    "rows": 1819,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-27"
+   },
+   {
+    "code": "sz.002685",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002686",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002689",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002690",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002693",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002694",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002697",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002703",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002705",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002709",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002711",
+    "rows": 1591,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2021-07-15"
+   },
+   {
+    "code": "sz.002714",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002716",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002719",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002725",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002726",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002727",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002730",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002733",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002739",
+    "rows": 2884,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002743",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-02-17",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002746",
+    "rows": 2867,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-02-16",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002751",
+    "rows": 2001,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-04-24",
+    "last_date": "2023-07-13"
+   },
+   {
+    "code": "sz.002752",
+    "rows": 2826,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-04-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002757",
+    "rows": 2802,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-05-27",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002758",
+    "rows": 2802,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-05-27",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002760",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002761",
+    "rows": 2792,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-06-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002762",
+    "rows": 2792,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-06-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002763",
+    "rows": 2792,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-06-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002765",
+    "rows": 2790,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-06-12",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002766",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002769",
+    "rows": 2780,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-06-29",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002770",
+    "rows": 1699,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-06-30",
+    "last_date": "2022-06-23"
+   },
+   {
+    "code": "sz.002773",
+    "rows": 2781,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-06-26",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002775",
+    "rows": 2780,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-06-29",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.002776",
+    "rows": 2091,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-06-26",
+    "last_date": "2024-01-25"
+   },
+   {
+    "code": "sz.300003",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300006",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300010",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300014",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300018",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300027",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300031",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300035",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300037",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300039",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300040",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300041",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300045",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300047",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300051",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300055",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300066",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300068",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300069",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300073",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300074",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300075",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300077",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300078",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300079",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300080",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300083",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300087",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300093",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300097",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300099",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300100",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300102",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300109",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300110",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300111",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300112",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300113",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300120",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300124",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300126",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300127",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300130",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300133",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300137",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300147",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300149",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300150",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300156",
+    "rows": 1376,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2020-08-25"
+   },
+   {
+    "code": "sz.300157",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300158",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300163",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300164",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300166",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300167",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 1,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300168",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300170",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300174",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300176",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300178",
+    "rows": 1816,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2022-06-22"
+   },
+   {
+    "code": "sz.300179",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300182",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300187",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300190",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300193",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300195",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300198",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300203",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300206",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300208",
+    "rows": 2562,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 2,
+    "first_date": "2015-01-05",
+    "last_date": "2025-07-18"
+   },
+   {
+    "code": "sz.300216",
+    "rows": 1392,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2020-09-16"
+   },
+   {
+    "code": "sz.300218",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300229",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300231",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300232",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300238",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300246",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300252",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300253",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300255",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300259",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300262",
+    "rows": 2342,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2024-08-19"
+   },
+   {
+    "code": "sz.300265",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300267",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300268",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300271",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300273",
+    "rows": 2069,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2023-07-06"
+   },
+   {
+    "code": "sz.300277",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300279",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300281",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300283",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300285",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300287",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300288",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300290",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300299",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300300",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300302",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300304",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300306",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300310",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300318",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300320",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300321",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300322",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300324",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300327",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300333",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300334",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300335",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300336",
+    "rows": 2068,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2023-07-05"
+   },
+   {
+    "code": "sz.300338",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300339",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300341",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300342",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300346",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 16,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300349",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300350",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300351",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300354",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300359",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300360",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300362",
+    "rows": 1623,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2021-08-30"
+   },
+   {
+    "code": "sz.300364",
+    "rows": 2885,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-21",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300365",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 8,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300370",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300373",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300377",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300379",
+    "rows": 2687,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-01-05",
+    "last_date": "2026-01-21"
+   },
+   {
+    "code": "sz.300384",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300385",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300388",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300394",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-02-17",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300396",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300397",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300403",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 19,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300406",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 15,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300410",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300414",
+    "rows": 2812,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-05-13",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300416",
+    "rows": 2884,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-01-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300417",
+    "rows": 2883,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-01-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300421",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-02-17",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300423",
+    "rows": 2866,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-02-17",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300425",
+    "rows": 2867,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 12,
+    "first_date": "2015-02-16",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300429",
+    "rows": 2846,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-03-24",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300430",
+    "rows": 2849,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-03-19",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300431",
+    "rows": 1374,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 3,
+    "first_date": "2015-03-24",
+    "last_date": "2020-11-10"
+   },
+   {
+    "code": "sz.300432",
+    "rows": 2849,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-03-19",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300437",
+    "rows": 2825,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-04-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300440",
+    "rows": 2825,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-04-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300444",
+    "rows": 2825,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-04-23",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300447",
+    "rows": 2826,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-04-22",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300452",
+    "rows": 2810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-05-15",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300457",
+    "rows": 2811,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-05-14",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300458",
+    "rows": 2810,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-05-15",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300461",
+    "rows": 2808,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-05-19",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300462",
+    "rows": 2802,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-05-27",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300463",
+    "rows": 2801,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 10,
+    "first_date": "2015-05-28",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300468",
+    "rows": 2802,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-05-27",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300469",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300470",
+    "rows": 2790,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 17,
+    "first_date": "2015-06-12",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300472",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 5,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300473",
+    "rows": 2790,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-06-12",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300475",
+    "rows": 2792,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-06-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300476",
+    "rows": 2791,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 11,
+    "first_date": "2015-06-11",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300479",
+    "rows": 2790,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 6,
+    "first_date": "2015-06-12",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300480",
+    "rows": 2777,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 9,
+    "first_date": "2015-07-02",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300488",
+    "rows": 2778,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 13,
+    "first_date": "2015-07-01",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300490",
+    "rows": 2654,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-12-31",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300493",
+    "rows": 2669,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 14,
+    "first_date": "2015-12-10",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.300494",
+    "rows": 2654,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 7,
+    "first_date": "2015-12-31",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.302132",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 4,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399008",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399100",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399312",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399328",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399352",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399388",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399400",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399408",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399416",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399423",
+    "rows": 2874,
+    "neg_jumps": 0,
+    "nan_ratio": 1,
+    "ratio_change_days": 0,
+    "first_date": "2015-02-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399432",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399616",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399618",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399619",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399627",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399646",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399663",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399667",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399681",
+    "rows": 2735,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-08-31",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399689",
+    "rows": 2735,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-08-31",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399813",
+    "rows": 2879,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-29",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399919",
+    "rows": 993,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-01-25"
+   },
+   {
+    "code": "sz.399922",
+    "rows": 993,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-01-25"
+   },
+   {
+    "code": "sz.399952",
+    "rows": 993,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-01-25"
+   },
+   {
+    "code": "sz.399957",
+    "rows": 993,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2019-01-25"
+   },
+   {
+    "code": "sz.399966",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399990",
+    "rows": 2885,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-21",
+    "last_date": "2026-12-04"
+   },
+   {
+    "code": "sz.399991",
+    "rows": 2897,
+    "neg_jumps": 0,
+    "nan_ratio": 0,
+    "ratio_change_days": 0,
+    "first_date": "2015-01-05",
+    "last_date": "2026-12-04"
+   }
+  ]
+ },
+ "gate2_limit_band": {
+  "violation_rows": 917,
+  "violation_rate": 0.000318,
+  "pass": true
+ },
+ "bad_returns_rows": 921
+}

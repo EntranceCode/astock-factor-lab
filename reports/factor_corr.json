@@ -1,0 +1,180 @@
+{
+ "generated_at": "2026-12-07T16:25:39",
+ "rows": 2522121,
+ "codes": 1000,
+ "date_min": "2015-04-03",
+ "date_max": "2026-12-04",
+ "ls_days": 2835,
+ "xs_median": 900,
+ "cut": 0.7,
+ "cut_reason": "等权合成波动降幅=1-sqrt((1+rho)/2)；rho=0.7 时仅降 7.8%，rho=0.5 降 13.4%，rho=0.3 降 19.4%，故 rho>=0.7 视为同一注",
+ "value_corr": {
+  "rev5": {
+   "rev5": 1.0,
+   "mom20": -0.4076,
+   "vol20": -0.0022,
+   "turn20": -0.0239,
+   "size": -0.0292
+  },
+  "mom20": {
+   "rev5": -0.4076,
+   "mom20": 1.0,
+   "vol20": -0.1762,
+   "turn20": -0.1113,
+   "size": -0.114
+  },
+  "vol20": {
+   "rev5": -0.0022,
+   "mom20": -0.1762,
+   "vol20": 1.0,
+   "turn20": 0.7153,
+   "size": 0.4485
+  },
+  "turn20": {
+   "rev5": -0.0239,
+   "mom20": -0.1113,
+   "vol20": 0.7153,
+   "turn20": 1.0,
+   "size": 0.43
+  },
+  "size": {
+   "rev5": -0.0292,
+   "mom20": -0.114,
+   "vol20": 0.4485,
+   "turn20": 0.43,
+   "size": 1.0
+  }
+ },
+ "ls_corr": {
+  "rev5": {
+   "rev5": 1.0,
+   "mom20": -0.6035,
+   "vol20": -0.1818,
+   "turn20": -0.2206,
+   "size": 0.122
+  },
+  "mom20": {
+   "rev5": -0.6035,
+   "mom20": 1.0,
+   "vol20": 0.0255,
+   "turn20": 0.0164,
+   "size": -0.3336
+  },
+  "vol20": {
+   "rev5": -0.1818,
+   "mom20": 0.0255,
+   "vol20": 1.0,
+   "turn20": 0.9344,
+   "size": 0.3537
+  },
+  "turn20": {
+   "rev5": -0.2206,
+   "mom20": 0.0164,
+   "vol20": 0.9344,
+   "turn20": 1.0,
+   "size": 0.332
+  },
+  "size": {
+   "rev5": 0.122,
+   "mom20": -0.3336,
+   "vol20": 0.3537,
+   "turn20": 0.332,
+   "size": 1.0
+  }
+ },
+ "neff_ls": 2.989,
+ "neff_value": 3.451,
+ "cluster_ls": {
+  "rev5": 1,
+  "mom20": 2,
+  "vol20": 3,
+  "turn20": 3,
+  "size": 4
+ },
+ "cluster_value": {
+  "rev5": 3,
+  "mom20": 4,
+  "vol20": 1,
+  "turn20": 1,
+  "size": 2
+ },
+ "sensitivity": {
+  "|rho|>=0.6": {
+   "clusters": 3,
+   "assign": {
+    "rev5": 1,
+    "mom20": 1,
+    "vol20": 2,
+    "turn20": 2,
+    "size": 3
+   }
+  },
+  "|rho|>=0.7": {
+   "clusters": 4,
+   "assign": {
+    "rev5": 1,
+    "mom20": 2,
+    "vol20": 3,
+    "turn20": 3,
+    "size": 4
+   }
+  },
+  "|rho|>=0.8": {
+   "clusters": 4,
+   "assign": {
+    "rev5": 1,
+    "mom20": 2,
+    "vol20": 3,
+    "turn20": 3,
+    "size": 4
+   }
+  }
+ },
+ "m_clusters": 4,
+ "alpha_bonferroni": 0.0125,
+ "t_crit_two_sided": 2.498,
+ "representatives": {
+  "rev5": {
+   "cluster": 1,
+   "years": 12,
+   "mean": 0.04539,
+   "t": 9.98,
+   "direction": "正向",
+   "same_sign": 12,
+   "selected": true,
+   "why": "满足三条（方向：正向）"
+  },
+  "mom20": {
+   "cluster": 2,
+   "years": 12,
+   "mean": -0.06718,
+   "t": -9.92,
+   "direction": "负向（需取反使用）",
+   "same_sign": 12,
+   "selected": true,
+   "why": "满足三条（方向：负向，回测时因子取反）"
+  },
+  "vol20": {
+   "cluster": 3,
+   "years": 12,
+   "mean": 0.08002,
+   "t": 11.92,
+   "direction": "正向",
+   "same_sign": 12,
+   "selected": true,
+   "why": "满足三条（方向：正向）"
+  },
+  "size": {
+   "cluster": 4,
+   "years": 12,
+   "mean": 0.07668,
+   "t": 7.73,
+   "direction": "正向",
+   "same_sign": 12,
+   "selected": true,
+   "why": "满足三条（方向：正向）"
+  }
+ },
+ "independent_pass": 4,
+ "factors_passed_raw": 5
+}

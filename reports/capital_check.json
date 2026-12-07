@@ -1,0 +1,83 @@
+{
+ "capital": 20000,
+ "factor": "f_size",
+ "n_days": 2836,
+ "last_day": "2026-12-02",
+ "tiers": {
+  "10": {
+   "N": 10,
+   "budget_per_name": 2000.0,
+   "days": 2836,
+   "coverage_median": 1.0,
+   "coverage_p10": 0.6,
+   "held_median": 10,
+   "unbuyable_median": 0,
+   "concentrated_to_median": 10,
+   "max_weight_median": 0.0811,
+   "max_weight_p90": 0.0949,
+   "price_median": 8.02,
+   "price_p80": 14.93,
+   "capital_for_80pct": 14930
+  },
+  "20": {
+   "N": 20,
+   "budget_per_name": 1000.0,
+   "days": 2836,
+   "coverage_median": 0.75,
+   "coverage_p10": 0.25,
+   "held_median": 15,
+   "unbuyable_median": 5,
+   "concentrated_to_median": 15,
+   "max_weight_median": 0.0466,
+   "max_weight_p90": 0.0495,
+   "price_median": 7.62,
+   "price_p80": 14.18,
+   "capital_for_80pct": 28360
+  },
+  "30": {
+   "N": 30,
+   "budget_per_name": 667.0,
+   "days": 2836,
+   "coverage_median": 0.5,
+   "coverage_p10": 0.1,
+   "held_median": 15,
+   "unbuyable_median": 15,
+   "concentrated_to_median": 15,
+   "max_weight_median": 0.032,
+   "max_weight_p90": 0.0331,
+   "price_median": 7.43,
+   "price_p80": 13.78,
+   "capital_for_80pct": 41340
+  }
+ },
+ "example_last_day": [
+  {
+   "N": 10,
+   "budget": 2000,
+   "affordable": 10,
+   "unaffordable_codes": []
+  },
+  {
+   "N": 20,
+   "budget": 1000,
+   "affordable": 17,
+   "unaffordable_codes": [
+    "sh.603788",
+    "sh.600182",
+    "sh.600897"
+   ]
+  },
+  {
+   "N": 30,
+   "budget": 667,
+   "affordable": 20,
+   "unaffordable_codes": [
+    "sh.603788",
+    "sh.600283",
+    "sh.600182",
+    "sz.002098",
+    "sz.300306"
+   ]
+  }
+ ]
+}

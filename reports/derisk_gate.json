@@ -1,0 +1,26 @@
+{
+ "prereg": "config/prereg_derisk.json",
+ "window": [
+  "2024-01-01",
+  "2026-12-04"
+ ],
+ "draws": 100,
+ "cost_bp": 55.0,
+ "daily_rho": {
+  "median": 0.7343,
+  "p10": 0.7048,
+  "p90": 0.7592,
+  "mean": 0.7323
+ },
+ "monthly_rho": 0.7617,
+ "monthly_n": 36,
+ "by_year_rho": {
+  "2024": 0.9213,
+  "2025": 0.5063,
+  "2026": 0.4219
+ },
+ "sharpe_size10": 0.265,
+ "sharpe_vol20_10": 0.251,
+ "sr_combined_theory": 0.277,
+ "gate_verdict": "否决双因子合并"
+}

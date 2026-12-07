@@ -1,0 +1,1716 @@
+{
+ "prereg": "config/prereg_derisk.json",
+ "draws": 100,
+ "cost_bp": 55.0,
+ "recent_window": [
+  "2024-01-01",
+  "2026-12-04"
+ ],
+ "ext": {
+  "window": [
+   "2005-01-01",
+   "2026-12-04"
+  ],
+  "cells": [
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "基线 N10/illiq20/≤2/全市场"
+    },
+    "median": {
+     "sharpe": 0.57,
+     "max_dd": -0.6037,
+     "ann_net": 0.1308
+    },
+    "p10": {
+     "sharpe": 0.509,
+     "max_dd": -0.6326
+    },
+    "p90": {
+     "sharpe": 0.62,
+     "max_dd": -0.5844
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.133503,
+     "sharpe": 0.587,
+     "max_dd": -0.6062
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.038765,
+     "sharpe": 0.276,
+     "max_dd": -0.2866
+    },
+    "y2026": {
+     "ann_net": -0.087822,
+     "sharpe": -0.278
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.020419,
+      "sharpe": 0.223
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.655634,
+      "sharpe": 2.71
+     },
+     "2010": {
+      "ann_net": 0.133565,
+      "sharpe": 0.561
+     },
+     "2011": {
+      "ann_net": -0.267705,
+      "sharpe": -1.049
+     },
+     "2012": {
+      "ann_net": 0.020479,
+      "sharpe": 0.204
+     },
+     "2013": {
+      "ann_net": 0.174825,
+      "sharpe": 0.849
+     },
+     "2014": {
+      "ann_net": 0.546851,
+      "sharpe": 2.275
+     },
+     "2015": {
+      "ann_net": 0.71783,
+      "sharpe": 1.115
+     },
+     "2016": {
+      "ann_net": 0.30414,
+      "sharpe": 1.028
+     },
+     "2017": {
+      "ann_net": -0.136119,
+      "sharpe": -0.692
+     },
+     "2018": {
+      "ann_net": -0.203256,
+      "sharpe": -0.955
+     },
+     "2019": {
+      "ann_net": 0.209027,
+      "sharpe": 0.927
+     },
+     "2020": {
+      "ann_net": 0.191098,
+      "sharpe": 0.794
+     },
+     "2021": {
+      "ann_net": 0.244968,
+      "sharpe": 1.357
+     },
+     "2022": {
+      "ann_net": 0.110987,
+      "sharpe": 0.569
+     },
+     "2023": {
+      "ann_net": 0.07182,
+      "sharpe": 0.528
+     },
+     "2024": {
+      "ann_net": -0.022821,
+      "sharpe": 0.134
+     },
+     "2025": {
+      "ann_net": 0.242453,
+      "sharpe": 1.186
+     },
+     "2026": {
+      "ann_net": -0.087822,
+      "sharpe": -0.278
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 80.6,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   },
+   {
+    "cfg": {
+     "n_hold": 15,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "N15 分散化"
+    },
+    "median": {
+     "sharpe": 0.585,
+     "max_dd": -0.6035,
+     "ann_net": 0.1335
+    },
+    "p10": {
+     "sharpe": 0.567,
+     "max_dd": -0.6035
+    },
+    "p90": {
+     "sharpe": 0.606,
+     "max_dd": -0.6035
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.134134,
+     "sharpe": 0.589,
+     "max_dd": -0.6035
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.041337,
+     "sharpe": 0.284,
+     "max_dd": -0.2838
+    },
+    "y2026": {
+     "ann_net": -0.080961,
+     "sharpe": -0.244
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.028333,
+      "sharpe": 0.247
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.666965,
+      "sharpe": 2.715
+     },
+     "2010": {
+      "ann_net": 0.11787,
+      "sharpe": 0.516
+     },
+     "2011": {
+      "ann_net": -0.263243,
+      "sharpe": -1.03
+     },
+     "2012": {
+      "ann_net": 0.02721,
+      "sharpe": 0.231
+     },
+     "2013": {
+      "ann_net": 0.176516,
+      "sharpe": 0.86
+     },
+     "2014": {
+      "ann_net": 0.544889,
+      "sharpe": 2.276
+     },
+     "2015": {
+      "ann_net": 0.690321,
+      "sharpe": 1.093
+     },
+     "2016": {
+      "ann_net": 0.302212,
+      "sharpe": 1.022
+     },
+     "2017": {
+      "ann_net": -0.128216,
+      "sharpe": -0.642
+     },
+     "2018": {
+      "ann_net": -0.20795,
+      "sharpe": -0.976
+     },
+     "2019": {
+      "ann_net": 0.20033,
+      "sharpe": 0.895
+     },
+     "2020": {
+      "ann_net": 0.20326,
+      "sharpe": 0.826
+     },
+     "2021": {
+      "ann_net": 0.242385,
+      "sharpe": 1.334
+     },
+     "2022": {
+      "ann_net": 0.123121,
+      "sharpe": 0.617
+     },
+     "2023": {
+      "ann_net": 0.070392,
+      "sharpe": 0.52
+     },
+     "2024": {
+      "ann_net": -0.024354,
+      "sharpe": 0.128
+     },
+     "2025": {
+      "ann_net": 0.244857,
+      "sharpe": 1.191
+     },
+     "2026": {
+      "ann_net": -0.080961,
+      "sharpe": -0.244
+     }
+    },
+    "coverage": 0.8877,
+    "turnover_pct": 75.2,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   },
+   {
+    "cfg": {
+     "n_hold": 20,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "N20 分散化"
+    },
+    "median": {
+     "sharpe": 0.591,
+     "max_dd": -0.6035,
+     "ann_net": 0.135
+    },
+    "p10": {
+     "sharpe": 0.586,
+     "max_dd": -0.6035
+    },
+    "p90": {
+     "sharpe": 0.596,
+     "max_dd": -0.6035
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.135033,
+     "sharpe": 0.592,
+     "max_dd": -0.6035
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.042356,
+     "sharpe": 0.288,
+     "max_dd": -0.2812
+    },
+    "y2026": {
+     "ann_net": -0.078155,
+     "sharpe": -0.228
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.026161,
+      "sharpe": 0.24
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.66476,
+      "sharpe": 2.717
+     },
+     "2010": {
+      "ann_net": 0.114973,
+      "sharpe": 0.508
+     },
+     "2011": {
+      "ann_net": -0.262261,
+      "sharpe": -1.027
+     },
+     "2012": {
+      "ann_net": 0.028891,
+      "sharpe": 0.238
+     },
+     "2013": {
+      "ann_net": 0.182394,
+      "sharpe": 0.882
+     },
+     "2014": {
+      "ann_net": 0.556223,
+      "sharpe": 2.309
+     },
+     "2015": {
+      "ann_net": 0.690321,
+      "sharpe": 1.093
+     },
+     "2016": {
+      "ann_net": 0.302212,
+      "sharpe": 1.022
+     },
+     "2017": {
+      "ann_net": -0.126193,
+      "sharpe": -0.627
+     },
+     "2018": {
+      "ann_net": -0.20795,
+      "sharpe": -0.976
+     },
+     "2019": {
+      "ann_net": 0.199536,
+      "sharpe": 0.888
+     },
+     "2020": {
+      "ann_net": 0.207409,
+      "sharpe": 0.84
+     },
+     "2021": {
+      "ann_net": 0.242385,
+      "sharpe": 1.334
+     },
+     "2022": {
+      "ann_net": 0.11951,
+      "sharpe": 0.602
+     },
+     "2023": {
+      "ann_net": 0.072765,
+      "sharpe": 0.534
+     },
+     "2024": {
+      "ann_net": -0.022934,
+      "sharpe": 0.131
+     },
+     "2025": {
+      "ann_net": 0.243141,
+      "sharpe": 1.182
+     },
+     "2026": {
+      "ann_net": -0.078155,
+      "sharpe": -0.228
+     }
+    },
+    "coverage": 0.7724,
+    "turnover_pct": 70.8,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   },
+   {
+    "cfg": {
+     "n_hold": 30,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "N30 分散化"
+    },
+    "median": {
+     "sharpe": 0.591,
+     "max_dd": -0.6035,
+     "ann_net": 0.135
+    },
+    "p10": {
+     "sharpe": 0.586,
+     "max_dd": -0.6035
+    },
+    "p90": {
+     "sharpe": 0.596,
+     "max_dd": -0.6035
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.135033,
+     "sharpe": 0.592,
+     "max_dd": -0.6035
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.042356,
+     "sharpe": 0.288,
+     "max_dd": -0.2812
+    },
+    "y2026": {
+     "ann_net": -0.078155,
+     "sharpe": -0.228
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.026161,
+      "sharpe": 0.24
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.66476,
+      "sharpe": 2.717
+     },
+     "2010": {
+      "ann_net": 0.114973,
+      "sharpe": 0.508
+     },
+     "2011": {
+      "ann_net": -0.262261,
+      "sharpe": -1.027
+     },
+     "2012": {
+      "ann_net": 0.028891,
+      "sharpe": 0.238
+     },
+     "2013": {
+      "ann_net": 0.182394,
+      "sharpe": 0.882
+     },
+     "2014": {
+      "ann_net": 0.556223,
+      "sharpe": 2.309
+     },
+     "2015": {
+      "ann_net": 0.690321,
+      "sharpe": 1.093
+     },
+     "2016": {
+      "ann_net": 0.302212,
+      "sharpe": 1.022
+     },
+     "2017": {
+      "ann_net": -0.126193,
+      "sharpe": -0.627
+     },
+     "2018": {
+      "ann_net": -0.20795,
+      "sharpe": -0.976
+     },
+     "2019": {
+      "ann_net": 0.199536,
+      "sharpe": 0.888
+     },
+     "2020": {
+      "ann_net": 0.207409,
+      "sharpe": 0.84
+     },
+     "2021": {
+      "ann_net": 0.242385,
+      "sharpe": 1.334
+     },
+     "2022": {
+      "ann_net": 0.11951,
+      "sharpe": 0.602
+     },
+     "2023": {
+      "ann_net": 0.072765,
+      "sharpe": 0.534
+     },
+     "2024": {
+      "ann_net": -0.022934,
+      "sharpe": 0.131
+     },
+     "2025": {
+      "ann_net": 0.243141,
+      "sharpe": 1.182
+     },
+     "2026": {
+      "ann_net": -0.078155,
+      "sharpe": -0.228
+     }
+    },
+    "coverage": 0.5449,
+    "turnover_pct": 70.8,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   },
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.3,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "illiq 尾 30%"
+    },
+    "median": {
+     "sharpe": 0.603,
+     "max_dd": -0.5951,
+     "ann_net": 0.1415
+    },
+    "p10": {
+     "sharpe": 0.549,
+     "max_dd": -0.6239
+    },
+    "p90": {
+     "sharpe": 0.64,
+     "max_dd": -0.5819
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.142357,
+     "sharpe": 0.613,
+     "max_dd": -0.5953
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.04253,
+     "sharpe": 0.288,
+     "max_dd": -0.2932
+    },
+    "y2026": {
+     "ann_net": -0.059759,
+     "sharpe": -0.135
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.015422,
+      "sharpe": 0.207
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.60784,
+      "sharpe": 2.688
+     },
+     "2010": {
+      "ann_net": 0.138827,
+      "sharpe": 0.568
+     },
+     "2011": {
+      "ann_net": -0.229347,
+      "sharpe": -0.88
+     },
+     "2012": {
+      "ann_net": 0.01503,
+      "sharpe": 0.18
+     },
+     "2013": {
+      "ann_net": 0.193938,
+      "sharpe": 0.919
+     },
+     "2014": {
+      "ann_net": 0.469616,
+      "sharpe": 2.039
+     },
+     "2015": {
+      "ann_net": 0.791022,
+      "sharpe": 1.17
+     },
+     "2016": {
+      "ann_net": 0.351053,
+      "sharpe": 1.104
+     },
+     "2017": {
+      "ann_net": -0.114815,
+      "sharpe": -0.551
+     },
+     "2018": {
+      "ann_net": -0.2079,
+      "sharpe": -0.978
+     },
+     "2019": {
+      "ann_net": 0.233724,
+      "sharpe": 1.014
+     },
+     "2020": {
+      "ann_net": 0.236067,
+      "sharpe": 0.932
+     },
+     "2021": {
+      "ann_net": 0.259966,
+      "sharpe": 1.433
+     },
+     "2022": {
+      "ann_net": 0.102122,
+      "sharpe": 0.539
+     },
+     "2023": {
+      "ann_net": 0.08036,
+      "sharpe": 0.56
+     },
+     "2024": {
+      "ann_net": -0.014014,
+      "sharpe": 0.159
+     },
+     "2025": {
+      "ann_net": 0.210586,
+      "sharpe": 1.041
+     },
+     "2026": {
+      "ann_net": -0.059759,
+      "sharpe": -0.135
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 86.1,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   },
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.4,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "illiq 尾 40%"
+    },
+    "median": {
+     "sharpe": 0.61,
+     "max_dd": -0.5838,
+     "ann_net": 0.1441
+    },
+    "p10": {
+     "sharpe": 0.57,
+     "max_dd": -0.5949
+    },
+    "p90": {
+     "sharpe": 0.649,
+     "max_dd": -0.5812
+    },
+    "mean_series": {
+     "days": 5263,
+     "ann": 0.144674,
+     "sharpe": 0.619,
+     "max_dd": -0.5861
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.008294,
+     "sharpe": 0.174,
+     "max_dd": -0.2897
+    },
+    "y2026": {
+     "ann_net": -0.137977,
+     "sharpe": -0.498
+    },
+    "by_year": {
+     "2005": {
+      "ann_net": 0.021663,
+      "sharpe": 0.228
+     },
+     "2006": {
+      "ann_net": -0.005523,
+      "sharpe": -1.002
+     },
+     "2007": {
+      "ann_net": -0.0055,
+      "sharpe": -1.0
+     },
+     "2008": {
+      "ann_net": -0.005411,
+      "sharpe": -0.992
+     },
+     "2009": {
+      "ann_net": 1.576673,
+      "sharpe": 2.674
+     },
+     "2010": {
+      "ann_net": 0.100421,
+      "sharpe": 0.46
+     },
+     "2011": {
+      "ann_net": -0.220605,
+      "sharpe": -0.815
+     },
+     "2012": {
+      "ann_net": 0.041137,
+      "sharpe": 0.289
+     },
+     "2013": {
+      "ann_net": 0.198872,
+      "sharpe": 0.917
+     },
+     "2014": {
+      "ann_net": 0.493795,
+      "sharpe": 2.103
+     },
+     "2015": {
+      "ann_net": 0.901925,
+      "sharpe": 1.253
+     },
+     "2016": {
+      "ann_net": 0.340642,
+      "sharpe": 1.097
+     },
+     "2017": {
+      "ann_net": -0.060044,
+      "sharpe": -0.221
+     },
+     "2018": {
+      "ann_net": -0.224545,
+      "sharpe": -1.068
+     },
+     "2019": {
+      "ann_net": 0.21873,
+      "sharpe": 0.975
+     },
+     "2020": {
+      "ann_net": 0.269307,
+      "sharpe": 1.028
+     },
+     "2021": {
+      "ann_net": 0.279526,
+      "sharpe": 1.458
+     },
+     "2022": {
+      "ann_net": 0.120523,
+      "sharpe": 0.613
+     },
+     "2023": {
+      "ann_net": 0.066932,
+      "sharpe": 0.482
+     },
+     "2024": {
+      "ann_net": -0.016194,
+      "sharpe": 0.152
+     },
+     "2025": {
+      "ann_net": 0.19159,
+      "sharpe": 0.952
+     },
+     "2026": {
+      "ann_net": -0.137977,
+      "sharpe": -0.498
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 79.4,
+    "empty_rebal": 3,
+    "draws_pass": 0,
+    "pass_stopline": false
+   }
+  ],
+  "baseline": {
+   "cfg": {
+    "n_hold": 10,
+    "illiq_tail": 0.2,
+    "max_per_ind": 2,
+    "price_cap": 20.0,
+    "rank_mode": "market",
+    "name": "基线 N10/illiq20/≤2/全市场"
+   },
+   "median": {
+    "sharpe": 0.57,
+    "max_dd": -0.6037,
+    "ann_net": 0.1308
+   },
+   "p10": {
+    "sharpe": 0.509,
+    "max_dd": -0.6326
+   },
+   "p90": {
+    "sharpe": 0.62,
+    "max_dd": -0.5844
+   },
+   "mean_series": {
+    "days": 5263,
+    "ann": 0.133503,
+    "sharpe": 0.587,
+    "max_dd": -0.6062
+   },
+   "recent": {
+    "days": 706,
+    "ann": 0.038765,
+    "sharpe": 0.276,
+    "max_dd": -0.2866
+   },
+   "y2026": {
+    "ann_net": -0.087822,
+    "sharpe": -0.278
+   },
+   "by_year": {
+    "2005": {
+     "ann_net": 0.020419,
+     "sharpe": 0.223
+    },
+    "2006": {
+     "ann_net": -0.005523,
+     "sharpe": -1.002
+    },
+    "2007": {
+     "ann_net": -0.0055,
+     "sharpe": -1.0
+    },
+    "2008": {
+     "ann_net": -0.005411,
+     "sharpe": -0.992
+    },
+    "2009": {
+     "ann_net": 1.655634,
+     "sharpe": 2.71
+    },
+    "2010": {
+     "ann_net": 0.133565,
+     "sharpe": 0.561
+    },
+    "2011": {
+     "ann_net": -0.267705,
+     "sharpe": -1.049
+    },
+    "2012": {
+     "ann_net": 0.020479,
+     "sharpe": 0.204
+    },
+    "2013": {
+     "ann_net": 0.174825,
+     "sharpe": 0.849
+    },
+    "2014": {
+     "ann_net": 0.546851,
+     "sharpe": 2.275
+    },
+    "2015": {
+     "ann_net": 0.71783,
+     "sharpe": 1.115
+    },
+    "2016": {
+     "ann_net": 0.30414,
+     "sharpe": 1.028
+    },
+    "2017": {
+     "ann_net": -0.136119,
+     "sharpe": -0.692
+    },
+    "2018": {
+     "ann_net": -0.203256,
+     "sharpe": -0.955
+    },
+    "2019": {
+     "ann_net": 0.209027,
+     "sharpe": 0.927
+    },
+    "2020": {
+     "ann_net": 0.191098,
+     "sharpe": 0.794
+    },
+    "2021": {
+     "ann_net": 0.244968,
+     "sharpe": 1.357
+    },
+    "2022": {
+     "ann_net": 0.110987,
+     "sharpe": 0.569
+    },
+    "2023": {
+     "ann_net": 0.07182,
+     "sharpe": 0.528
+    },
+    "2024": {
+     "ann_net": -0.022821,
+     "sharpe": 0.134
+    },
+    "2025": {
+     "ann_net": 0.242453,
+     "sharpe": 1.186
+    },
+    "2026": {
+     "ann_net": -0.087822,
+     "sharpe": -0.278
+    }
+   },
+   "coverage": 1.0,
+   "turnover_pct": 80.6,
+   "empty_rebal": 3,
+   "draws_pass": 0,
+   "pass_stopline": false
+  },
+  "dd_analysis": {
+   "peak": "2015-06-11",
+   "trough": "2015-07-07",
+   "dd": -0.6062,
+   "calendar_days": 26,
+   "recovery": null,
+   "median_liquidity_pct_of_holdings": 0.2413,
+   "max_single_industry_share": 0.1,
+   "top_industries": [
+    [
+     "C27医药制造业",
+     0.1
+    ],
+    [
+     "C18纺织服装、服饰业",
+     0.1
+    ],
+    [
+     "C38电气机械和器材制造业",
+     0.1
+    ],
+    [
+     "R87广播、电视、电影和录音制作业",
+     0.1
+    ],
+    [
+     "C30非金属矿物制品业",
+     0.1
+    ]
+   ],
+   "avg_holdings": 10.0
+  },
+  "vol_target": {
+   "cfg": {
+    "n_hold": 10,
+    "illiq_tail": 0.2,
+    "max_per_ind": 2,
+    "price_cap": 20.0,
+    "rank_mode": "market",
+    "name": "基线+60日波动率目标15%"
+   },
+   "median": {
+    "sharpe": 0.562,
+    "max_dd": -0.3936,
+    "ann_net": 0.0752
+   },
+   "p10": {
+    "sharpe": 0.482,
+    "max_dd": -0.4539
+   },
+   "p90": {
+    "sharpe": 0.62,
+    "max_dd": -0.3488
+   },
+   "mean_series": {
+    "days": 5263,
+    "ann": 0.075537,
+    "sharpe": 0.583,
+    "max_dd": -0.3964
+   },
+   "recent": {
+    "days": 706,
+    "ann": 0.017265,
+    "sharpe": 0.187,
+    "max_dd": -0.2021
+   },
+   "y2026": {
+    "ann_net": -0.045355,
+    "sharpe": -0.232
+   },
+   "by_year": {
+    "2005": {
+     "ann_net": 0.160136,
+     "sharpe": 1.462
+    },
+    "2006": {
+     "ann_net": -0.003358,
+     "sharpe": -1.002
+    },
+    "2007": {
+     "ann_net": -0.0055,
+     "sharpe": -1.0
+    },
+    "2008": {
+     "ann_net": -0.005411,
+     "sharpe": -0.992
+    },
+    "2009": {
+     "ann_net": 0.642778,
+     "sharpe": 2.729
+    },
+    "2010": {
+     "ann_net": 0.039268,
+     "sharpe": 0.331
+    },
+    "2011": {
+     "ann_net": -0.186739,
+     "sharpe": -1.303
+    },
+    "2012": {
+     "ann_net": -0.021596,
+     "sharpe": -0.075
+    },
+    "2013": {
+     "ann_net": 0.071401,
+     "sharpe": 0.543
+    },
+    "2014": {
+     "ann_net": 0.468481,
+     "sharpe": 2.617
+    },
+    "2015": {
+     "ann_net": 0.432235,
+     "sharpe": 2.086
+    },
+    "2016": {
+     "ann_net": 0.157839,
+     "sharpe": 1.184
+    },
+    "2017": {
+     "ann_net": -0.162735,
+     "sharpe": -1.099
+    },
+    "2018": {
+     "ann_net": -0.189068,
+     "sharpe": -1.26
+    },
+    "2019": {
+     "ann_net": 0.150707,
+     "sharpe": 1.083
+    },
+    "2020": {
+     "ann_net": 0.133673,
+     "sharpe": 0.801
+    },
+    "2021": {
+     "ann_net": 0.183305,
+     "sharpe": 1.284
+    },
+    "2022": {
+     "ann_net": 0.054587,
+     "sharpe": 0.441
+    },
+    "2023": {
+     "ann_net": 0.062042,
+     "sharpe": 0.494
+    },
+    "2024": {
+     "ann_net": -0.027234,
+     "sharpe": -0.054
+    },
+    "2025": {
+     "ann_net": 0.126872,
+     "sharpe": 0.95
+    },
+    "2026": {
+     "ann_net": -0.045355,
+     "sharpe": -0.232
+    }
+   },
+   "coverage": 1.0,
+   "turnover_pct": 80.6,
+   "empty_rebal": 3,
+   "mean_exposure": 0.671,
+   "draws_pass": 0,
+   "pass_stopline": false
+  },
+  "stop_line": {
+   "baseline_sharpe": 0.57,
+   "baseline_dd": -0.6037,
+   "n_cells": 7,
+   "passed": [],
+   "verdict": "不可持有"
+  }
+ },
+ "main": {
+  "window": [
+   "2015-01-01",
+   "2026-12-04"
+  ],
+  "cells": [
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "market",
+     "name": "主库基线 N10/illiq20/≤2/全市场"
+    },
+    "median": {
+     "sharpe": 0.373,
+     "max_dd": -0.6377,
+     "ann_net": 0.0708
+    },
+    "p10": {
+     "sharpe": 0.281,
+     "max_dd": -0.6934
+    },
+    "p90": {
+     "sharpe": 0.454,
+     "max_dd": -0.5906
+    },
+    "mean_series": {
+     "days": 2836,
+     "ann": 0.07874,
+     "sharpe": 0.4,
+     "max_dd": -0.6187
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.069315,
+     "sharpe": 0.373,
+     "max_dd": -0.3465
+    },
+    "y2026": {
+     "ann_net": -0.141674,
+     "sharpe": -0.569
+    },
+    "by_year": {
+     "2015": {
+      "ann_net": 0.042821,
+      "sharpe": 0.472
+     },
+     "2016": {
+      "ann_net": 0.194754,
+      "sharpe": 0.739
+     },
+     "2017": {
+      "ann_net": -0.164416,
+      "sharpe": -0.994
+     },
+     "2018": {
+      "ann_net": -0.268209,
+      "sharpe": -1.151
+     },
+     "2019": {
+      "ann_net": 0.310078,
+      "sharpe": 1.325
+     },
+     "2020": {
+      "ann_net": 0.187638,
+      "sharpe": 0.785
+     },
+     "2021": {
+      "ann_net": 0.291917,
+      "sharpe": 1.561
+     },
+     "2022": {
+      "ann_net": 0.090956,
+      "sharpe": 0.487
+     },
+     "2023": {
+      "ann_net": 0.205229,
+      "sharpe": 1.235
+     },
+     "2024": {
+      "ann_net": 0.026886,
+      "sharpe": 0.27
+     },
+     "2025": {
+      "ann_net": 0.359652,
+      "sharpe": 1.684
+     },
+     "2026": {
+      "ann_net": -0.141674,
+      "sharpe": -0.569
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 96.4,
+    "empty_rebal": 0
+   },
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.2,
+     "max_per_ind": 1,
+     "price_cap": 20.0,
+     "rank_mode": "industry_neutral",
+     "name": "行业内 N10/行业≤1"
+    },
+    "median": {
+     "sharpe": 0.36,
+     "max_dd": -0.6641,
+     "ann_net": 0.066
+    },
+    "p10": {
+     "sharpe": 0.271,
+     "max_dd": -0.7266
+    },
+    "p90": {
+     "sharpe": 0.459,
+     "max_dd": -0.616
+    },
+    "mean_series": {
+     "days": 2836,
+     "ann": 0.07501,
+     "sharpe": 0.388,
+     "max_dd": -0.6517
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.083841,
+     "sharpe": 0.419,
+     "max_dd": -0.3244
+    },
+    "y2026": {
+     "ann_net": -0.14573,
+     "sharpe": -0.567
+    },
+    "by_year": {
+     "2015": {
+      "ann_net": 0.05065,
+      "sharpe": 0.488
+     },
+     "2016": {
+      "ann_net": 0.158013,
+      "sharpe": 0.624
+     },
+     "2017": {
+      "ann_net": -0.18338,
+      "sharpe": -1.042
+     },
+     "2018": {
+      "ann_net": -0.279248,
+      "sharpe": -1.207
+     },
+     "2019": {
+      "ann_net": 0.299819,
+      "sharpe": 1.269
+     },
+     "2020": {
+      "ann_net": 0.210192,
+      "sharpe": 0.843
+     },
+     "2021": {
+      "ann_net": 0.311629,
+      "sharpe": 1.627
+     },
+     "2022": {
+      "ann_net": 0.070306,
+      "sharpe": 0.405
+     },
+     "2023": {
+      "ann_net": 0.178033,
+      "sharpe": 1.139
+     },
+     "2024": {
+      "ann_net": 0.048677,
+      "sharpe": 0.317
+     },
+     "2025": {
+      "ann_net": 0.390726,
+      "sharpe": 1.732
+     },
+     "2026": {
+      "ann_net": -0.14573,
+      "sharpe": -0.567
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 97.3,
+    "empty_rebal": 0
+   },
+   {
+    "cfg": {
+     "n_hold": 10,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "industry_neutral",
+     "name": "行业内 N10/行业≤2"
+    },
+    "median": {
+     "sharpe": 0.374,
+     "max_dd": -0.6654,
+     "ann_net": 0.071
+    },
+    "p10": {
+     "sharpe": 0.277,
+     "max_dd": -0.7098
+    },
+    "p90": {
+     "sharpe": 0.461,
+     "max_dd": -0.6161
+    },
+    "mean_series": {
+     "days": 2836,
+     "ann": 0.077604,
+     "sharpe": 0.395,
+     "max_dd": -0.6513
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.090576,
+     "sharpe": 0.438,
+     "max_dd": -0.3282
+    },
+    "y2026": {
+     "ann_net": -0.136434,
+     "sharpe": -0.508
+    },
+    "by_year": {
+     "2015": {
+      "ann_net": 0.051698,
+      "sharpe": 0.491
+     },
+     "2016": {
+      "ann_net": 0.151976,
+      "sharpe": 0.607
+     },
+     "2017": {
+      "ann_net": -0.181146,
+      "sharpe": -1.027
+     },
+     "2018": {
+      "ann_net": -0.277181,
+      "sharpe": -1.191
+     },
+     "2019": {
+      "ann_net": 0.297325,
+      "sharpe": 1.242
+     },
+     "2020": {
+      "ann_net": 0.20558,
+      "sharpe": 0.824
+     },
+     "2021": {
+      "ann_net": 0.326927,
+      "sharpe": 1.68
+     },
+     "2022": {
+      "ann_net": 0.063743,
+      "sharpe": 0.377
+     },
+     "2023": {
+      "ann_net": 0.189066,
+      "sharpe": 1.182
+     },
+     "2024": {
+      "ann_net": 0.048869,
+      "sharpe": 0.318
+     },
+     "2025": {
+      "ann_net": 0.401859,
+      "sharpe": 1.74
+     },
+     "2026": {
+      "ann_net": -0.136434,
+      "sharpe": -0.508
+     }
+    },
+    "coverage": 1.0,
+    "turnover_pct": 98.2,
+    "empty_rebal": 0
+   },
+   {
+    "cfg": {
+     "n_hold": 20,
+     "illiq_tail": 0.2,
+     "max_per_ind": 1,
+     "price_cap": 20.0,
+     "rank_mode": "industry_neutral",
+     "name": "行业内 N20/行业≤1"
+    },
+    "median": {
+     "sharpe": 0.373,
+     "max_dd": -0.6434,
+     "ann_net": 0.0704
+    },
+    "p10": {
+     "sharpe": 0.325,
+     "max_dd": -0.6801
+    },
+    "p90": {
+     "sharpe": 0.449,
+     "max_dd": -0.6133
+    },
+    "mean_series": {
+     "days": 2836,
+     "ann": 0.075743,
+     "sharpe": 0.391,
+     "max_dd": -0.6389
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.076361,
+     "sharpe": 0.398,
+     "max_dd": -0.3187
+    },
+    "y2026": {
+     "ann_net": -0.152071,
+     "sharpe": -0.621
+    },
+    "by_year": {
+     "2015": {
+      "ann_net": 0.05873,
+      "sharpe": 0.492
+     },
+     "2016": {
+      "ann_net": 0.17643,
+      "sharpe": 0.676
+     },
+     "2017": {
+      "ann_net": -0.174658,
+      "sharpe": -1.004
+     },
+     "2018": {
+      "ann_net": -0.277408,
+      "sharpe": -1.2
+     },
+     "2019": {
+      "ann_net": 0.295535,
+      "sharpe": 1.264
+     },
+     "2020": {
+      "ann_net": 0.198092,
+      "sharpe": 0.809
+     },
+     "2021": {
+      "ann_net": 0.308835,
+      "sharpe": 1.617
+     },
+     "2022": {
+      "ann_net": 0.086913,
+      "sharpe": 0.472
+     },
+     "2023": {
+      "ann_net": 0.170176,
+      "sharpe": 1.115
+     },
+     "2024": {
+      "ann_net": 0.050155,
+      "sharpe": 0.319
+     },
+     "2025": {
+      "ann_net": 0.37037,
+      "sharpe": 1.695
+     },
+     "2026": {
+      "ann_net": -0.152071,
+      "sharpe": -0.621
+     }
+    },
+    "coverage": 0.6667,
+    "turnover_pct": 95.5,
+    "empty_rebal": 0
+   },
+   {
+    "cfg": {
+     "n_hold": 20,
+     "illiq_tail": 0.2,
+     "max_per_ind": 2,
+     "price_cap": 20.0,
+     "rank_mode": "industry_neutral",
+     "name": "行业内 N20/行业≤2"
+    },
+    "median": {
+     "sharpe": 0.374,
+     "max_dd": -0.6476,
+     "ann_net": 0.0708
+    },
+    "p10": {
+     "sharpe": 0.318,
+     "max_dd": -0.6824
+    },
+    "p90": {
+     "sharpe": 0.455,
+     "max_dd": -0.6124
+    },
+    "mean_series": {
+     "days": 2836,
+     "ann": 0.077622,
+     "sharpe": 0.396,
+     "max_dd": -0.6398
+    },
+    "recent": {
+     "days": 706,
+     "ann": 0.086347,
+     "sharpe": 0.427,
+     "max_dd": -0.3273
+    },
+    "y2026": {
+     "ann_net": -0.135394,
+     "sharpe": -0.519
+    },
+    "by_year": {
+     "2015": {
+      "ann_net": 0.067632,
+      "sharpe": 0.505
+     },
+     "2016": {
+      "ann_net": 0.163952,
+      "sharpe": 0.64
+     },
+     "2017": {
+      "ann_net": -0.174757,
+      "sharpe": -1.0
+     },
+     "2018": {
+      "ann_net": -0.277964,
+      "sharpe": -1.195
+     },
+     "2019": {
+      "ann_net": 0.295125,
+      "sharpe": 1.241
+     },
+     "2020": {
+      "ann_net": 0.1993,
+      "sharpe": 0.808
+     },
+     "2021": {
+      "ann_net": 0.321875,
+      "sharpe": 1.661
+     },
+     "2022": {
+      "ann_net": 0.065173,
+      "sharpe": 0.384
+     },
+     "2023": {
+      "ann_net": 0.179942,
+      "sharpe": 1.152
+     },
+     "2024": {
+      "ann_net": 0.046106,
+      "sharpe": 0.311
+     },
+     "2025": {
+      "ann_net": 0.388251,
+      "sharpe": 1.724
+     },
+     "2026": {
+      "ann_net": -0.135394,
+      "sharpe": -0.519
+     }
+    },
+    "coverage": 0.6792,
+    "turnover_pct": 95.5,
+    "empty_rebal": 0
+   }
+  ],
+  "note": "补充证据，不参与停止线",
+  "baseline": {
+   "cfg": {
+    "n_hold": 10,
+    "illiq_tail": 0.2,
+    "max_per_ind": 2,
+    "price_cap": 20.0,
+    "rank_mode": "market",
+    "name": "主库基线 N10/illiq20/≤2/全市场"
+   },
+   "median": {
+    "sharpe": 0.373,
+    "max_dd": -0.6377,
+    "ann_net": 0.0708
+   },
+   "p10": {
+    "sharpe": 0.281,
+    "max_dd": -0.6934
+   },
+   "p90": {
+    "sharpe": 0.454,
+    "max_dd": -0.5906
+   },
+   "mean_series": {
+    "days": 2836,
+    "ann": 0.07874,
+    "sharpe": 0.4,
+    "max_dd": -0.6187
+   },
+   "recent": {
+    "days": 706,
+    "ann": 0.069315,
+    "sharpe": 0.373,
+    "max_dd": -0.3465
+   },
+   "y2026": {
+    "ann_net": -0.141674,
+    "sharpe": -0.569
+   },
+   "by_year": {
+    "2015": {
+     "ann_net": 0.042821,
+     "sharpe": 0.472
+    },
+    "2016": {
+     "ann_net": 0.194754,
+     "sharpe": 0.739
+    },
+    "2017": {
+     "ann_net": -0.164416,
+     "sharpe": -0.994
+    },
+    "2018": {
+     "ann_net": -0.268209,
+     "sharpe": -1.151
+    },
+    "2019": {
+     "ann_net": 0.310078,
+     "sharpe": 1.325
+    },
+    "2020": {
+     "ann_net": 0.187638,
+     "sharpe": 0.785
+    },
+    "2021": {
+     "ann_net": 0.291917,
+     "sharpe": 1.561
+    },
+    "2022": {
+     "ann_net": 0.090956,
+     "sharpe": 0.487
+    },
+    "2023": {
+     "ann_net": 0.205229,
+     "sharpe": 1.235
+    },
+    "2024": {
+     "ann_net": 0.026886,
+     "sharpe": 0.27
+    },
+    "2025": {
+     "ann_net": 0.359652,
+     "sharpe": 1.684
+    },
+    "2026": {
+     "ann_net": -0.141674,
+     "sharpe": -0.569
+    }
+   },
+   "coverage": 1.0,
+   "turnover_pct": 96.4,
+   "empty_rebal": 0
+  },
+  "deltas_vs_baseline": [
+   {
+    "name": "行业内 N10/行业≤1",
+    "dd_delta": -0.0264,
+    "sharpe_delta": -0.013,
+    "ann_delta": -0.0048
+   },
+   {
+    "name": "行业内 N10/行业≤2",
+    "dd_delta": -0.0277,
+    "sharpe_delta": 0.001,
+    "ann_delta": 0.0002
+   },
+   {
+    "name": "行业内 N20/行业≤1",
+    "dd_delta": -0.0057,
+    "sharpe_delta": 0.0,
+    "ann_delta": -0.0004
+   },
+   {
+    "name": "行业内 N20/行业≤2",
+    "dd_delta": -0.0099,
+    "sharpe_delta": 0.001,
+    "ann_delta": 0.0
+   }
+  ]
+ }
+}

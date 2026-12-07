@@ -1,0 +1,66 @@
+{
+ "capital": 20000,
+ "draws": 100,
+ "benchmark": {
+  "n_hold": 179,
+  "cost_bp": 20.0,
+  "ann_net": 0.1555,
+  "sharpe": 0.623
+ },
+ "tiers": {
+  "10": {
+   "n_hold": 10,
+   "cost_bp": 55.0,
+   "random": {
+    "ann_net_median": 0.1779,
+    "ann_net_p10": 0.1148,
+    "ann_net_p90": 0.2382,
+    "sharpe_median": 0.649,
+    "sharpe_p10": 0.493,
+    "sharpe_p90": 0.801,
+    "pct_positive": 1.0
+   },
+   "cheapest": {
+    "ann_net": 0.137526,
+    "sharpe": 0.545,
+    "max_dd": -0.5953
+   }
+  },
+  "20": {
+   "n_hold": 20,
+   "cost_bp": 105.0,
+   "random": {
+    "ann_net_median": 0.1715,
+    "ann_net_p10": 0.135,
+    "ann_net_p90": 0.2048,
+    "sharpe_median": 0.649,
+    "sharpe_p10": 0.554,
+    "sharpe_p90": 0.739,
+    "pct_positive": 1.0
+   },
+   "cheapest": {
+    "ann_net": 0.171796,
+    "sharpe": 0.64,
+    "max_dd": -0.6596
+   }
+  },
+  "30": {
+   "n_hold": 30,
+   "cost_bp": 155.0,
+   "random": {
+    "ann_net_median": 0.1748,
+    "ann_net_p10": 0.1412,
+    "ann_net_p90": 0.2054,
+    "sharpe_median": 0.665,
+    "sharpe_p10": 0.578,
+    "sharpe_p90": 0.741,
+    "pct_positive": 1.0
+   },
+   "cheapest": {
+    "ann_net": 0.172456,
+    "sharpe": 0.652,
+    "max_dd": -0.6186
+   }
+  }
+ }
+}

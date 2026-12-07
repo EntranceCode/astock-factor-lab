@@ -1,0 +1,584 @@
+{
+ "prereg": "config/prereg_attrib2026.json",
+ "root": "data/ext2005root",
+ "cut_month_day": "12-04",
+ "cost_bp": 20.0,
+ "factors": {
+  "size": {
+   "window_full": [
+    "2005-04-06",
+    "2026-12-02"
+   ],
+   "by_year": {
+    "2005": {
+     "days": 142,
+     "ret": -0.020683,
+     "gross_ret": 0.00144,
+     "sharpe": 0.046
+    },
+    "2007": {
+     "days": 163,
+     "ret": 0.933724,
+     "gross_ret": 0.972912,
+     "sharpe": 2.066
+    },
+    "2008": {
+     "days": 204,
+     "ret": -0.195077,
+     "gross_ret": -0.171786,
+     "sharpe": -0.117
+    },
+    "2009": {
+     "days": 224,
+     "ret": 2.614614,
+     "gross_ret": 2.72582,
+     "sharpe": 3.667
+    },
+    "2010": {
+     "days": 217,
+     "ret": 0.21877,
+     "gross_ret": 0.251582,
+     "sharpe": 0.922
+    },
+    "2011": {
+     "days": 217,
+     "ret": 0.025376,
+     "gross_ret": 0.049596,
+     "sharpe": 0.237
+    },
+    "2012": {
+     "days": 220,
+     "ret": 0.024901,
+     "gross_ret": 0.04714,
+     "sharpe": 0.232
+    },
+    "2013": {
+     "days": 219,
+     "ret": 0.190621,
+     "gross_ret": 0.212532,
+     "sharpe": 1.069
+    },
+    "2014": {
+     "days": 226,
+     "ret": 0.761118,
+     "gross_ret": 0.797069,
+     "sharpe": 3.559
+    },
+    "2015": {
+     "days": 127,
+     "ret": 0.561056,
+     "gross_ret": 0.586555,
+     "sharpe": 2.009
+    },
+    "2016": {
+     "days": 224,
+     "ret": 0.27997,
+     "gross_ret": 0.309821,
+     "sharpe": 1.033
+    },
+    "2017": {
+     "days": 225,
+     "ret": -0.243055,
+     "gross_ret": -0.228052,
+     "sharpe": -1.553
+    },
+    "2018": {
+     "days": 225,
+     "ret": -0.196541,
+     "gross_ret": -0.182667,
+     "sharpe": -0.868
+    },
+    "2019": {
+     "days": 225,
+     "ret": 0.267653,
+     "gross_ret": 0.287601,
+     "sharpe": 1.265
+    },
+    "2020": {
+     "days": 224,
+     "ret": 0.078486,
+     "gross_ret": 0.09633,
+     "sharpe": 0.449
+    },
+    "2021": {
+     "days": 223,
+     "ret": 0.191298,
+     "gross_ret": 0.204615,
+     "sharpe": 1.257
+    },
+    "2022": {
+     "days": 222,
+     "ret": 0.273951,
+     "gross_ret": 0.292764,
+     "sharpe": 1.28
+    },
+    "2023": {
+     "days": 223,
+     "ret": 0.142286,
+     "gross_ret": 0.154951,
+     "sharpe": 1.128
+    },
+    "2024": {
+     "days": 222,
+     "ret": 0.229036,
+     "gross_ret": 0.245274,
+     "sharpe": 0.782
+    },
+    "2025": {
+     "days": 224,
+     "ret": 0.460836,
+     "gross_ret": 0.483912,
+     "sharpe": 2.269
+    },
+    "2026": {
+     "days": 221,
+     "ret": -0.113137,
+     "gross_ret": -0.101244,
+     "sharpe": -0.507
+    }
+   },
+   "year_count": 21,
+   "ref_years": [
+    2005,
+    2025
+   ],
+   "ref_count": 20,
+   "neg_share": 0.2,
+   "neg_years": [
+    2005,
+    2008,
+    2017,
+    2018
+   ],
+   "worst_ref": {
+    "year": 2017,
+    "ret": -0.243055
+   },
+   "best_ref": {
+    "year": 2009,
+    "ret": 2.614614
+   },
+   "max_neg_streak_ref": 2,
+   "r2026": -0.113137,
+   "ratio_vs_worst": 0.4655,
+   "rank_from_worst": 4,
+   "pct_years_worse": 0.15,
+   "pct_years_better": 0.85,
+   "in_worst_quintile": true
+  },
+  "vol20": {
+   "window_full": [
+    "2005-04-06",
+    "2026-12-02"
+   ],
+   "by_year": {
+    "2005": {
+     "days": 142,
+     "ret": -0.188996,
+     "gross_ret": -0.158911,
+     "sharpe": -1.328
+    },
+    "2007": {
+     "days": 163,
+     "ret": 0.794365,
+     "gross_ret": 0.894425,
+     "sharpe": 2.102
+    },
+    "2008": {
+     "days": 204,
+     "ret": -0.442489,
+     "gross_ret": -0.410596,
+     "sharpe": -1.066
+    },
+    "2009": {
+     "days": 224,
+     "ret": 1.148525,
+     "gross_ret": 1.2722,
+     "sharpe": 2.583
+    },
+    "2010": {
+     "days": 217,
+     "ret": -0.017666,
+     "gross_ret": 0.037348,
+     "sharpe": 0.06
+    },
+    "2011": {
+     "days": 217,
+     "ret": -0.120012,
+     "gross_ret": -0.072999,
+     "sharpe": -0.54
+    },
+    "2012": {
+     "days": 220,
+     "ret": -0.112439,
+     "gross_ret": -0.073576,
+     "sharpe": -0.626
+    },
+    "2013": {
+     "days": 219,
+     "ret": 0.101863,
+     "gross_ret": 0.150562,
+     "sharpe": 0.663
+    },
+    "2014": {
+     "days": 226,
+     "ret": 0.584859,
+     "gross_ret": 0.658571,
+     "sharpe": 3.044
+    },
+    "2015": {
+     "days": 127,
+     "ret": 0.375347,
+     "gross_ret": 0.429967,
+     "sharpe": 1.694
+    },
+    "2016": {
+     "days": 224,
+     "ret": 0.091317,
+     "gross_ret": 0.134454,
+     "sharpe": 0.516
+    },
+    "2017": {
+     "days": 225,
+     "ret": -0.088701,
+     "gross_ret": -0.051179,
+     "sharpe": -0.859
+    },
+    "2018": {
+     "days": 225,
+     "ret": -0.258911,
+     "gross_ret": -0.229076,
+     "sharpe": -1.622
+    },
+    "2019": {
+     "days": 225,
+     "ret": 0.245777,
+     "gross_ret": 0.298442,
+     "sharpe": 1.359
+    },
+    "2020": {
+     "days": 224,
+     "ret": 0.08641,
+     "gross_ret": 0.126086,
+     "sharpe": 0.503
+    },
+    "2021": {
+     "days": 223,
+     "ret": 0.173414,
+     "gross_ret": 0.209701,
+     "sharpe": 1.424
+    },
+    "2022": {
+     "days": 222,
+     "ret": -0.016035,
+     "gross_ret": 0.02124,
+     "sharpe": -0.004
+    },
+    "2023": {
+     "days": 223,
+     "ret": -0.006695,
+     "gross_ret": 0.031949,
+     "sharpe": -0.001
+    },
+    "2024": {
+     "days": 222,
+     "ret": 0.241077,
+     "gross_ret": 0.287562,
+     "sharpe": 1.058
+    },
+    "2025": {
+     "days": 224,
+     "ret": 0.124331,
+     "gross_ret": 0.163131,
+     "sharpe": 1.104
+    },
+    "2026": {
+     "days": 221,
+     "ret": -0.15291,
+     "gross_ret": -0.121962,
+     "sharpe": -1.217
+    }
+   },
+   "year_count": 21,
+   "ref_years": [
+    2005,
+    2025
+   ],
+   "ref_count": 20,
+   "neg_share": 0.45,
+   "neg_years": [
+    2005,
+    2008,
+    2010,
+    2011,
+    2012,
+    2017,
+    2018,
+    2022,
+    2023
+   ],
+   "worst_ref": {
+    "year": 2008,
+    "ret": -0.442489
+   },
+   "best_ref": {
+    "year": 2009,
+    "ret": 1.148525
+   },
+   "max_neg_streak_ref": 3,
+   "r2026": -0.15291,
+   "ratio_vs_worst": 0.3456,
+   "rank_from_worst": 4,
+   "pct_years_worse": 0.15,
+   "pct_years_better": 0.85,
+   "in_worst_quintile": true
+  }
+ },
+ "integrity": {
+  "2005": {
+   "year": 2005,
+   "window_days": 222,
+   "codes_in_window": 130,
+   "rows": 28860,
+   "suspend_rate": 0.0347,
+   "eligible_rows": 19171,
+   "eligible_per_day": 86.4,
+   "eligible_codes": 115
+  },
+  "2006": {
+   "year": 2006,
+   "window_days": 222,
+   "codes_in_window": 130,
+   "rows": 28688,
+   "suspend_rate": 0.134,
+   "eligible_rows": 22751,
+   "eligible_per_day": 102.5,
+   "eligible_codes": 114
+  },
+  "2007": {
+   "year": 2007,
+   "window_days": 224,
+   "codes_in_window": 129,
+   "rows": 28759,
+   "suspend_rate": 0.0867,
+   "eligible_rows": 24358,
+   "eligible_per_day": 108.7,
+   "eligible_codes": 113
+  },
+  "2008": {
+   "year": 2008,
+   "window_days": 227,
+   "codes_in_window": 126,
+   "rows": 28602,
+   "suspend_rate": 0.0355,
+   "eligible_rows": 26391,
+   "eligible_per_day": 116.3,
+   "eligible_codes": 116
+  },
+  "2009": {
+   "year": 2009,
+   "window_days": 225,
+   "codes_in_window": 126,
+   "rows": 28350,
+   "suspend_rate": 0.031,
+   "eligible_rows": 26574,
+   "eligible_per_day": 118.1,
+   "eligible_codes": 116
+  },
+  "2010": {
+   "year": 2010,
+   "window_days": 222,
+   "codes_in_window": 126,
+   "rows": 27785,
+   "suspend_rate": 0.0344,
+   "eligible_rows": 26079,
+   "eligible_per_day": 117.5,
+   "eligible_codes": 116
+  },
+  "2011": {
+   "year": 2011,
+   "window_days": 224,
+   "codes_in_window": 125,
+   "rows": 27933,
+   "suspend_rate": 0.0309,
+   "eligible_rows": 26330,
+   "eligible_per_day": 117.5,
+   "eligible_codes": 115
+  },
+  "2012": {
+   "year": 2012,
+   "window_days": 224,
+   "codes_in_window": 124,
+   "rows": 27776,
+   "suspend_rate": 0.022,
+   "eligible_rows": 26727,
+   "eligible_per_day": 119.3,
+   "eligible_codes": 118
+  },
+  "2013": {
+   "year": 2013,
+   "window_days": 219,
+   "codes_in_window": 124,
+   "rows": 27156,
+   "suspend_rate": 0.042,
+   "eligible_rows": 27272,
+   "eligible_per_day": 124.5,
+   "eligible_codes": 121
+  },
+  "2014": {
+   "year": 2014,
+   "window_days": 226,
+   "codes_in_window": 124,
+   "rows": 28024,
+   "suspend_rate": 0.0592,
+   "eligible_rows": 27383,
+   "eligible_per_day": 121.2,
+   "eligible_codes": 121
+  },
+  "2015": {
+   "year": 2015,
+   "window_days": 225,
+   "codes_in_window": 124,
+   "rows": 27900,
+   "suspend_rate": 0.1487,
+   "eligible_rows": 24499,
+   "eligible_per_day": 108.9,
+   "eligible_codes": 122
+  },
+  "2016": {
+   "year": 2016,
+   "window_days": 224,
+   "codes_in_window": 124,
+   "rows": 27776,
+   "suspend_rate": 0.0705,
+   "eligible_rows": 26948,
+   "eligible_per_day": 120.3,
+   "eligible_codes": 122
+  },
+  "2017": {
+   "year": 2017,
+   "window_days": 225,
+   "codes_in_window": 124,
+   "rows": 27701,
+   "suspend_rate": 0.0583,
+   "eligible_rows": 27173,
+   "eligible_per_day": 120.8,
+   "eligible_codes": 122
+  },
+  "2018": {
+   "year": 2018,
+   "window_days": 225,
+   "codes_in_window": 123,
+   "rows": 27675,
+   "suspend_rate": 0.0597,
+   "eligible_rows": 27287,
+   "eligible_per_day": 121.3,
+   "eligible_codes": 119
+  },
+  "2019": {
+   "year": 2019,
+   "window_days": 225,
+   "codes_in_window": 123,
+   "rows": 27675,
+   "suspend_rate": 0.0033,
+   "eligible_rows": 27644,
+   "eligible_per_day": 122.9,
+   "eligible_codes": 119
+  },
+  "2020": {
+   "year": 2020,
+   "window_days": 224,
+   "codes_in_window": 123,
+   "rows": 27478,
+   "suspend_rate": 0.0127,
+   "eligible_rows": 27080,
+   "eligible_per_day": 120.9,
+   "eligible_codes": 117
+  },
+  "2021": {
+   "year": 2021,
+   "window_days": 223,
+   "codes_in_window": 122,
+   "rows": 26892,
+   "suspend_rate": 0.0048,
+   "eligible_rows": 27304,
+   "eligible_per_day": 122.4,
+   "eligible_codes": 117
+  },
+  "2022": {
+   "year": 2022,
+   "window_days": 222,
+   "codes_in_window": 120,
+   "rows": 26540,
+   "suspend_rate": 0.003,
+   "eligible_rows": 27273,
+   "eligible_per_day": 122.9,
+   "eligible_codes": 118
+  },
+  "2023": {
+   "year": 2023,
+   "window_days": 223,
+   "codes_in_window": 119,
+   "rows": 26537,
+   "suspend_rate": 0.0009,
+   "eligible_rows": 27780,
+   "eligible_per_day": 124.6,
+   "eligible_codes": 117
+  },
+  "2024": {
+   "year": 2024,
+   "window_days": 223,
+   "codes_in_window": 119,
+   "rows": 26103,
+   "suspend_rate": 0.0057,
+   "eligible_rows": 27050,
+   "eligible_per_day": 121.3,
+   "eligible_codes": 119
+  },
+  "2025": {
+   "year": 2025,
+   "window_days": 224,
+   "codes_in_window": 114,
+   "rows": 25536,
+   "suspend_rate": 0.0032,
+   "eligible_rows": 27045,
+   "eligible_per_day": 120.7,
+   "eligible_codes": 112
+  },
+  "2026": {
+   "year": 2026,
+   "window_days": 223,
+   "codes_in_window": 114,
+   "rows": 25422,
+   "suspend_rate": 0.0015,
+   "eligible_rows": 23774,
+   "eligible_per_day": 106.6,
+   "eligible_codes": 114
+  }
+ },
+ "data_integrity_gate": {
+  "deltas_2026_vs_2025": {
+   "eligible_per_day": 0.1168,
+   "eligible_rows": 0.1209,
+   "suspend_rate": -0.0017
+  },
+  "pass": true
+ },
+ "sync": {
+  "both_negative_2026": true,
+  "size_2026": -0.113137,
+  "vol20_2026": -0.15291,
+  "both_bottom_quintile": true
+ },
+ "decision": {
+  "criteria": {
+   "neg_share>=0.25": false,
+   "ratio<=0.25": false,
+   "rank_from_worst>3": true
+  },
+  "branch": "B_deviation",
+  "label": "偏离历史常态，需归因",
+  "boundary_flag": false,
+  "data_gate_passed": true
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "generated_at": "2026-12-07T16:49:19",
+ "rows_eligible": 2544031,
+ "codes": 1000,
+ "days": 2836,
+ "xs_median": 908,
+ "cost_definition": "cost_bp 为双边合计，按 turnover 计",
+ "execution": "T 收盘信号 / T+1 开盘买 / T+2 开盘卖",
+ "results": {
+  "rev5": {
+   "factor": "rev5",
+   "quintiles": {
+    "Q1": {
+     "ann_gross": -0.178399,
+     "ann_mean": -0.146942
+    },
+    "Q2": {
+     "ann_gross": 0.091963,
+     "ann_mean": 0.134561
+    },
+    "Q3": {
+     "ann_gross": 0.101127,
+     "ann_mean": 0.145359
+    },
+    "Q4": {
+     "ann_gross": 0.104467,
+     "ann_mean": 0.152118
+    },
+    "Q5": {
+     "ann_gross": 0.005599,
+     "ann_mean": 0.068104
+    }
+   },
+   "costs": {
+    "0": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.216232,
+      "ann_net": 0.216232,
+      "ann_turnover": 166.78,
+      "cost_total": 0.0,
+      "gross_total": 2.520124,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 1.098,
+      "max_drawdown_net": -0.34
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.005599,
+      "ann_net": 0.005599,
+      "ann_turnover": 87.16,
+      "cost_total": 0.0,
+      "gross_total": 0.798109,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 0.194,
+      "max_drawdown_net": -0.6998
+     }
+    },
+    "10": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.216232,
+      "ann_net": 0.029461,
+      "ann_turnover": 166.78,
+      "cost_total": 1.954501,
+      "gross_total": 2.520124,
+      "cost_share_of_gross": 0.7756,
+      "net_sharpe": 0.246,
+      "max_drawdown_net": -0.3718
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.005599,
+      "ann_net": -0.078377,
+      "ann_turnover": 87.16,
+      "cost_total": 1.021381,
+      "gross_total": 0.798109,
+      "cost_share_of_gross": 1.2798,
+      "net_sharpe": -0.054,
+      "max_drawdown_net": -0.8211
+     }
+    },
+    "20": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.216232,
+      "ann_net": -0.128732,
+      "ann_turnover": 166.78,
+      "cost_total": 3.909002,
+      "gross_total": 2.520124,
+      "cost_share_of_gross": 1.5511,
+      "net_sharpe": -0.605,
+      "max_drawdown_net": -0.8253
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.005599,
+      "ann_net": -0.155368,
+      "ann_turnover": 87.16,
+      "cost_total": 2.042761,
+      "gross_total": 0.798109,
+      "cost_share_of_gross": 2.5595,
+      "net_sharpe": -0.302,
+      "max_drawdown_net": -0.9253
+     }
+    },
+    "30": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.216232,
+      "ann_net": -0.262703,
+      "ann_turnover": 166.78,
+      "cost_total": 5.863502,
+      "gross_total": 2.520124,
+      "cost_share_of_gross": 2.3267,
+      "net_sharpe": -1.455,
+      "max_drawdown_net": -0.9743
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.005599,
+      "ann_net": -0.225953,
+      "ann_turnover": 87.16,
+      "cost_total": 3.064142,
+      "gross_total": 0.798109,
+      "cost_share_of_gross": 3.8393,
+      "net_sharpe": -0.55,
+      "max_drawdown_net": -0.9725
+     }
+    }
+   },
+   "ls_gross_sharpe": 1.098
+  },
+  "vol20": {
+   "factor": "vol20",
+   "quintiles": {
+    "Q1": {
+     "ann_gross": -0.174127,
+     "ann_mean": -0.116379
+    },
+    "Q2": {
+     "ann_gross": 0.032468,
+     "ann_mean": 0.092001
+    },
+    "Q3": {
+     "ann_gross": 0.094098,
+     "ann_mean": 0.142372
+    },
+    "Q4": {
+     "ann_gross": 0.115302,
+     "ann_mean": 0.153583
+    },
+    "Q5": {
+     "ann_gross": 0.052299,
+     "ann_mean": 0.081712
+    }
+   },
+   "costs": {
+    "0": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.188693,
+      "ann_net": 0.188693,
+      "ann_turnover": 36.87,
+      "cost_total": 0.0,
+      "gross_total": 2.321439,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 0.881,
+      "max_drawdown_net": -0.4825
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.052299,
+      "ann_net": 0.052299,
+      "ann_turnover": 19.3,
+      "cost_total": 0.0,
+      "gross_total": 0.957589,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 0.332,
+      "max_drawdown_net": -0.6667
+     }
+    },
+    "10": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.188693,
+      "ann_net": 0.145684,
+      "ann_turnover": 36.87,
+      "cost_total": 0.432045,
+      "gross_total": 2.321439,
+      "cost_share_of_gross": 0.1861,
+      "net_sharpe": 0.717,
+      "max_drawdown_net": -0.4956
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.052299,
+      "ann_net": 0.032176,
+      "ann_turnover": 19.3,
+      "cost_total": 0.226182,
+      "gross_total": 0.957589,
+      "cost_share_of_gross": 0.2362,
+      "net_sharpe": 0.253,
+      "max_drawdown_net": -0.6894
+     }
+    },
+    "20": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.188693,
+      "ann_net": 0.104224,
+      "ann_turnover": 36.87,
+      "cost_total": 0.86409,
+      "gross_total": 2.321439,
+      "cost_share_of_gross": 0.3722,
+      "net_sharpe": 0.553,
+      "max_drawdown_net": -0.5183
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.052299,
+      "ann_net": 0.012436,
+      "ann_turnover": 19.3,
+      "cost_total": 0.452364,
+      "gross_total": 0.957589,
+      "cost_share_of_gross": 0.4724,
+      "net_sharpe": 0.175,
+      "max_drawdown_net": -0.7105
+     }
+    },
+    "30": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.188693,
+      "ann_net": 0.064257,
+      "ann_turnover": 36.87,
+      "cost_total": 1.296135,
+      "gross_total": 2.321439,
+      "cost_share_of_gross": 0.5583,
+      "net_sharpe": 0.389,
+      "max_drawdown_net": -0.5399
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.052299,
+      "ann_net": -0.006929,
+      "ann_turnover": 19.3,
+      "cost_total": 0.678546,
+      "gross_total": 0.957589,
+      "cost_share_of_gross": 0.7086,
+      "net_sharpe": 0.097,
+      "max_drawdown_net": -0.7303
+     }
+    }
+   },
+   "ls_gross_sharpe": 0.881
+  },
+  "size": {
+   "factor": "size",
+   "quintiles": {
+    "Q1": {
+     "ann_gross": -0.126342,
+     "ann_mean": -0.08148
+    },
+    "Q2": {
+     "ann_gross": -0.050782,
+     "ann_mean": 0.000678
+    },
+    "Q3": {
+     "ann_gross": 0.028279,
+     "ann_mean": 0.079107
+    },
+    "Q4": {
+     "ann_gross": 0.107954,
+     "ann_mean": 0.15241
+    },
+    "Q5": {
+     "ann_gross": 0.172844,
+     "ann_mean": 0.208385
+    }
+   },
+   "costs": {
+    "0": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.315258,
+      "ann_net": 0.315258,
+      "ann_turnover": 13.21,
+      "cost_total": 0.0,
+      "gross_total": 3.396927,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 1.636,
+      "max_drawdown_net": -0.2539
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.172844,
+      "ann_net": 0.172844,
+      "ann_turnover": 7.45,
+      "cost_total": 0.0,
+      "gross_total": 2.44206,
+      "cost_share_of_gross": 0.0,
+      "net_sharpe": 0.671,
+      "max_drawdown_net": -0.577
+     }
+    },
+    "10": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.315258,
+      "ann_net": 0.298016,
+      "ann_turnover": 13.21,
+      "cost_total": 0.154758,
+      "gross_total": 3.396927,
+      "cost_share_of_gross": 0.0456,
+      "net_sharpe": 1.561,
+      "max_drawdown_net": -0.2588
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.172844,
+      "ann_net": 0.164121,
+      "ann_turnover": 7.45,
+      "cost_total": 0.087286,
+      "gross_total": 2.44206,
+      "cost_share_of_gross": 0.0357,
+      "net_sharpe": 0.647,
+      "max_drawdown_net": -0.5779
+     }
+    },
+    "20": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.315258,
+      "ann_net": 0.281,
+      "ann_turnover": 13.21,
+      "cost_total": 0.309516,
+      "gross_total": 3.396927,
+      "cost_share_of_gross": 0.0911,
+      "net_sharpe": 1.487,
+      "max_drawdown_net": -0.2661
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.172844,
+      "ann_net": 0.155462,
+      "ann_turnover": 7.45,
+      "cost_total": 0.174572,
+      "gross_total": 2.44206,
+      "cost_share_of_gross": 0.0715,
+      "net_sharpe": 0.623,
+      "max_drawdown_net": -0.5787
+     }
+    },
+    "30": {
+     "long_short": {
+      "days": 2836,
+      "ann_gross": 0.315258,
+      "ann_net": 0.264204,
+      "ann_turnover": 13.21,
+      "cost_total": 0.464274,
+      "gross_total": 3.396927,
+      "cost_share_of_gross": 0.1367,
+      "net_sharpe": 1.412,
+      "max_drawdown_net": -0.2734
+     },
+     "long_only_q5": {
+      "days": 2836,
+      "ann_gross": 0.172844,
+      "ann_net": 0.146867,
+      "ann_turnover": 7.45,
+      "cost_total": 0.261859,
+      "gross_total": 2.44206,
+      "cost_share_of_gross": 0.1072,
+      "net_sharpe": 0.599,
+      "max_drawdown_net": -0.5796
+     }
+    }
+   },
+   "ls_gross_sharpe": 1.636
+  }
+ }
+}
